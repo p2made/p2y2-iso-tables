@@ -56,7 +56,6 @@ class m261129_162514_create_iso_tables extends Migration
 			'part2t' => $this->char(3),
 			'part1' => $this->char(2),
 			'ref_name' => $this->string(255)->notNull(),
-			'print_name' => $this->string(255)->notNull(),
 			'scope' => $this->char(1)->notNull(),
 			'language_type' => $this->char(1)->notNull(),
 			'level' => $this->string(255)->notNull(),
