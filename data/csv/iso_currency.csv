@@ -1,0 +1,181 @@
+iso4217,numeric,name_en,name_es,name_fr,symbol,suffix,minor_unit,marked_as_fund
+(.+),(.+),(.+),(.+),(.+),(.+),(.+),(.+),(.+)
+AED,784,UAE Dirham,Dírham emiratí,Dirham des Émirats arabes unis,د.إ,1,2,FALSE
+AFN,971,Afghani,Afgani,Afghani,؋,0,2,FALSE
+ALL,008,Lek,Lek,Lek,L,0,2,FALSE
+AMD,051,Armenian Dram,Dram,Dram,֏,0,2,FALSE
+AOA,973,Kwanza,Kuanza,Kwanza,Kz,0,2,FALSE
+ARS,032,Argentine Peso,Peso argentino,Peso argentin,$,0,2,FALSE
+AUD,036,Australian Dollar,Dólar australiano,Dollar australien,$,0,2,FALSE
+AWG,533,Aruban Florin,Florín arubeño,Florin arubain,ƒ,0,2,FALSE
+AZN,944,Azerbaijan Manat,Manat azerbaiyano,Manat azerbaïdjanais,₼,0,2,FALSE
+BAM,977,Convertible Mark,Marco convertible,Mark convertible,KM,0,2,FALSE
+BBD,052,Barbados Dollar,Dólar barbadense,Dollar de la Barbade,Bds$,0,2,FALSE
+BDT,050,Taka,Taka,Taka,৳,0,2,FALSE
+BGN,975,Bulgarian Lev,Leva,Lev,лв,1,null,FALSE
+BHD,048,Bahraini Dinar,Dinar bareiní,Dinar de Bahreïn,.د.ب,1,3,FALSE
+BIF,108,Burundi Franc,Franco burundés,Franc burundais,Fbu,0,0,FALSE
+BMD,060,Bermudian Dollar,Dólar bermudeño,Dollar des Bermudes,$,0,2,FALSE
+BND,096,Brunei Dollar,Dólar bruneano,Dollar de Brunei,$,0,2,FALSE
+BOB,068,Boliviano,Boliviano,Boliviano,Bs.,0,2,FALSE
+BOV,984,Mvdol,Mvdol,Mvdol,BOV,0,2,FALSE
+BRL,986,Brazilian Real,Real,Real,R$,0,2,FALSE
+BSD,044,Bahamian Dollar,Dólar bahameño,Dollar des Bahamas,B$,0,2,FALSE
+BTN,064,Ngultrum,Gultrum,Ngultrum,Nu.,0,2,FALSE
+BWP,072,Pula,Pula,Pula,P,0,2,FALSE
+BYN,933,Belarusian Ruble,Rublo bielorruso,Rouble biélorusse,Br,1,2,FALSE
+BZD,084,Belize Dollar,Dólar beliceño,Dollar de Belize,BZ$,0,2,FALSE
+CAD,124,Canadian Dollar,Dólar canadiense,Dollar canadien,$,0,2,FALSE
+CDF,976,Congolese Franc,Franco congoleño,Franc congolais,FC,0,2,FALSE
+CHE,947,WIR Euro,Euro WIR,Euro WIR,€,0,2,FALSE
+CHF,756,Swiss Franc,Franco suizo,Franc suisse,Fr,0,2,FALSE
+CHW,948,WIR Franc,Franco WIR,Franc WIR,Fr,0,2,FALSE
+CLF,990,Unidad de Fomento,Unidad de Fomento,Unidad de Fomento,UF,0,4,FALSE
+CLP,152,Chilean Peso,Peso chileno,Peso chilien,$,0,0,FALSE
+CNY,156,Yuan Renminbi,Yuan renminbi,Yuan renminbi,¥,1,2,FALSE
+COP,170,Colombian Peso,Peso colombiano,Peso colombien,$,0,2,FALSE
+COU,970,Unidad de Valor Real,Unidad de Valor Real,Unidad de Valor Real,COU,0,2,FALSE
+CRC,188,Costa Rican Colon,Colón costarricense,Colon costaricien,₡,0,2,FALSE
+CUP,192,Cuban Peso,Peso cubano,Peso cubain,$,0,2,FALSE
+CVE,132,Cabo Verde Escudo,Escudo caboverdiano,Escudo de Cabo Verde,Esc,0,2,FALSE
+CZK,203,Czech Koruna,Corona checa,Couronne tchèque,Kč,1,2,FALSE
+DJF,262,Djibouti Franc,Franco yibutiano,Franc de Djibouti,Fdj,0,0,FALSE
+DKK,208,Danish Krone,Corona danesa,Couronne danoise,kr,1,2,FALSE
+DOP,214,Dominican Peso,Peso dominicano,Peso dominicain,RD$,0,2,FALSE
+DZD,012,Algerian Dinar,Dinar argelino,Dinar algérien,دج,1,2,FALSE
+EGP,818,Egyptian Pound,Libra egipcia,Livre égyptienne,E£,1,2,FALSE
+ERN,232,Nakfa,Nakfa,Nakfa,Nfk,0,2,FALSE
+ETB,230,Ethiopian Birr,Bir,Birr,Br,0,2,FALSE
+EUR,978,Euro,Euro,Euro,€,0,2,FALSE
+FJD,242,Fiji Dollar,Dólar fiyiano,Dollar des Fidji,$,0,2,FALSE
+FKP,238,Falkland Islands Pound,Libra de las Islas Malvinas,Livre des Falkland,£,0,2,FALSE
+GBP,826,Pound Sterling,Libra esterlina,Livre sterling,£,0,2,FALSE
+GEL,981,Lari,Lari,Lari,₾,0,2,FALSE
+GHS,936,Ghana Cedi,Cedi,Cedi ghanéen,₵,0,2,FALSE
+GIP,292,Gibraltar Pound,Libra gibraltareña,Livre de Gibraltar,£,0,2,FALSE
+GMD,270,Dalasi,Dalasi,Dalasi,D,0,2,FALSE
+GNF,324,Guinean Franc,Franco guineano,Franc guinéen,Fr,0,0,FALSE
+GTQ,320,Quetzal,Quetzal,Quetzal,Q,0,2,FALSE
+GYD,328,Guyana Dollar,Dólar guyanés,Dollar du Guyana,$,0,2,FALSE
+HKD,344,Hong Kong Dollar,Dólar hongkonés,Dollar de Hong Kong,$,0,2,FALSE
+HNL,340,Lempira,Lempira,Lempira,L,0,2,FALSE
+HTG,332,Gourde,Gurde,Gourde,G,0,2,FALSE
+HUF,348,Forint,Forinto,Forint,Ft,1,2,FALSE
+IDR,360,Rupiah,Rupia,Roupie,Rp,0,2,FALSE
+ILS,376,New Israeli Sheqel,Séquel,Shekel,₪,0,2,FALSE
+INR,356,Indian Rupee,Rupia india,Roupie indienne,₹,0,2,FALSE
+IQD,368,Iraqi Dinar,Dinar iraquí,Dinar iraquien,ع.د,1,3,FALSE
+IRR,364,Iranian Rial,Rial iraní,Rial iranien,﷼,0,2,FALSE
+ISK,352,Iceland Krona,Corona islandesa,Couronne islandaise,kr,1,0,FALSE
+JMD,388,Jamaican Dollar,Dólar jamaicano,Dollar jamaïcain,J$,0,2,FALSE
+JOD,400,Jordanian Dinar,Dinar jordano,Dinar jordanien,JD,1,3,FALSE
+JPY,392,Yen,Yen,Yen,¥,1,0,FALSE
+KES,404,Kenyan Shilling,Chelín keniata,Shilling kényan,KSh,0,2,FALSE
+KGS,417,Som,Som,Som,сом,0,2,FALSE
+KHR,116,Riel,Riel,Riel,៛,0,2,FALSE
+KMF,174,Comorian Franc,Franco comorense,Franc comorien,CF,0,0,FALSE
+KPW,408,North Korean Won,Won de la República Popular Democrática de Corea,Won nord-coréen,₩,0,2,FALSE
+KRW,410,Won,Won de la República de Corea,Won sud-coréen,₩,1,0,FALSE
+KWD,414,Kuwaiti Dinar,Dinar kuwaití,Dinar koweïtien,د.ك,1,3,FALSE
+KYD,136,Cayman Islands Dollar,Dólar caimanés,Dollar des Îles Cayman,CI$,0,2,FALSE
+KZT,398,Tenge,Tengue,Tenge,₸,0,2,FALSE
+LAK,418,Lao Kip,Kip,Kip,₭,0,2,FALSE
+LBP,422,Lebanese Pound,Libra libanesa,Livre libanaise,ل.ل,1,2,FALSE
+LKR,144,Sri Lanka Rupee,Rupia esrilanquesa,Roupie sri-lankaise,Rs,0,2,FALSE
+LRD,430,Liberian Dollar,Dólar liberiano,Dollar libérien,LD$,0,2,FALSE
+LSL,426,Loti,Loti,Loti,L,0,2,FALSE
+LYD,434,Libyan Dinar,Dinar libio,Dinar libyen,ل.د,1,3,FALSE
+MAD,504,Moroccan Dirham,Dírham marroquí,Dirham marocain,د.م.,1,2,FALSE
+MDL,498,Moldovan Leu,Leu moldavo,Leu moldave,L,0,2,FALSE
+MGA,969,Malagasy Ariary,Ariari,Ariary,Ar,0,2,FALSE
+MKD,807,Denar,Denar,Denar,ден,0,2,FALSE
+MMK,104,Kyat,Kiat,Kyat,K,0,2,FALSE
+MNT,496,Tugrik,Tugrik,Tugrik,₮,1,2,FALSE
+MOP,446,Pataca,Pataca,Pataca,MOP$,0,2,FALSE
+MRU,929,Ouguiya,Uguiya,Ouguiya,UM,0,2,FALSE
+MUR,480,Mauritius Rupee,Rupia mauriciana,Roupie mauricienne,₨,0,2,FALSE
+MVR,462,Rufiyaa,Rufiya,Rufiyaa,ރ.,0,2,FALSE
+MWK,454,Malawi Kwacha,Kuacha malauí,Kwacha du Malawi,MK,0,2,FALSE
+MXN,484,Mexican Peso,Peso mexicano,Peso mexicain,$,0,2,FALSE
+MXV,979,Mexican Unidad de Inversion (UDI),Unidad de Inversión Mexicana,Unidad de Inversion mexicaine,MXV,0,2,FALSE
+MYR,458,Malaysian Ringgit,Ringit,Ringgit,RM,0,2,FALSE
+MZN,943,Mozambique Metical,Metical,Metical,MT,0,2,FALSE
+NAD,516,Namibia Dollar,Dólar namibio,Dollar namibien,N$,0,2,FALSE
+NGN,566,Naira,Naira,Naira,₦,0,2,FALSE
+NIO,558,Cordoba Oro,Córdoba oro,Córdoba oro,C$,0,2,FALSE
+NOK,578,Norwegian Krone,Corona noruega,Couronne norvégienne,kr,1,2,FALSE
+NPR,524,Nepalese Rupee,Rupia nepalesa,Roupie népalaise,₨,0,2,FALSE
+NZD,554,New Zealand Dollar,Dólar neozelandés,Dollar néo-zélandais,$,0,2,FALSE
+OMR,512,Rial Omani,Rial omaní,Rial d’Oman,﷼,1,3,FALSE
+PAB,590,Balboa,Balboa,Balboa,B/.,0,2,FALSE
+PEN,604,Sol,Sol,Sol,S/,0,2,FALSE
+PGK,598,Kina,Kina,Kina,K,0,2,FALSE
+PHP,608,Philippine Peso,Peso filipino,Peso philippin,₱,0,2,FALSE
+PKR,586,Pakistan Rupee,Rupia pakistaní,Roupie pakistanaise,₨,0,2,FALSE
+PLN,985,Zloty,Esloti,Zloty,zł,1,2,FALSE
+PYG,600,Guarani,Guaraní,Guarani,₲,0,0,FALSE
+QAR,634,Qatari Rial,Rial catarí,Rial du Qatar,ر.ق,1,2,FALSE
+RON,946,Romanian Leu,Leu rumano,Leu roumain,lei,1,2,FALSE
+RSD,941,Serbian Dinar,Dinar serbio,Dinar serbe,дин.,0,2,FALSE
+RUB,643,Russian Ruble,Rublo ruso,Rouble russe,₽,1,2,FALSE
+RWF,646,Rwanda Franc,Franco ruandés,Franc rwandais,FRw,0,0,FALSE
+SAR,682,Saudi Riyal,Riyal saudí,Riyal saoudien,ر.س,1,2,FALSE
+SBD,090,Solomon Islands Dollar,Dólar salomonense,Dollar des Îles Salomon,Si$,0,2,FALSE
+SCR,690,Seychelles Rupee,Rupia seychellense,Roupie seychelloise,₨,0,2,FALSE
+SDG,938,Sudanese Pound,Libra sudanesa,Livre soudanaise,ج.س.,1,2,FALSE
+SEK,752,Swedish Krona,Corona sueca,Couronne suédoise,kr,1,2,FALSE
+SGD,702,Singapore Dollar,Dólar singapurense,Dollar de Singapour,$,0,2,FALSE
+SHP,654,Saint Helena Pound,Libra de Santa Elena,Livre de Sainte-Hélène,£,0,2,FALSE
+SLE,925,Leone,Leona,Leone,Le,0,2,FALSE
+SOS,706,Somali Shilling,Chelín somalí,Shilling somalien,Sh,0,2,FALSE
+SRD,968,Surinam Dollar,Dólar surinamés,Dollar surinamais,$,0,2,FALSE
+SSP,728,South Sudanese Pound,Libra sursudanesa,Livre sud-soudanaise,£,0,2,FALSE
+STN,930,Dobra,Dobra,Dobra,Db,0,2,FALSE
+SVC,222,El Salvador Colon,Colón salvadoreño,Colon salvadorien,₡,0,2,FALSE
+SYP,760,Syrian Pound,Libra siria,Livre syrienne,£S,1,2,FALSE
+SZL,748,Lilangeni,Lilangeni,Lilangeni,E,0,2,FALSE
+THB,764,Baht,Bat,Baht,฿,0,2,FALSE
+TJS,972,Somoni,Somoni,Somoni,ЅM,0,2,FALSE
+TMT,934,Turkmenistan New Manat,Manat turcomano,Manat turkmène,m,0,2,FALSE
+TND,788,Tunisian Dinar,Dinar tunecino,Dinar tunisien,د.ت,1,3,FALSE
+TOP,776,Pa’anga,Paanga,Pa’anga,T$,0,2,FALSE
+TRY,949,Turkish Lira,Lira turca,Livre turque,₺,0,2,FALSE
+TTD,780,Trinidad and Tobago Dollar,Dólar de Trinidad y Tobago,Dollar de Trinité-et-Tobago,TT$,0,2,FALSE
+TWD,901,New Taiwan Dollar,Nuevo dólar taiwanés,Nouveau dollar de Taïwan,NT$,0,2,FALSE
+TZS,834,Tanzanian Shilling,Chelín tanzano,Shilling tanzanien,TSh,0,2,FALSE
+UAH,980,Hryvnia,Grivna,Hryvnia,₴,1,2,FALSE
+UGX,800,Uganda Shilling,Chelín ugandés,Shilling ougandais,UGX,0,0,FALSE
+USD,840,US Dollar,Dólar estadounidense,Dollar des États-Unis,$,0,2,FALSE
+USN,997,US Dollar (Next day),Dólar estadounidense,Dollar des États-Unis,$N,0,2,FALSE
+UYI,940,Uruguay Peso en Unidades Indexadas (UI),Peso Uruguayo en Unidades Indexadas,Uruguay Peso en Unidades Indexadas,UYI,0,0,FALSE
+UYU,858,Peso Uruguayo,Peso uruguayo,Peso uruguayen,$U,0,2,FALSE
+UYW,927,Unidad Previsional,Unidad Previsional,Unidad Previsional,UYW,0,4,FALSE
+UZS,860,Uzbekistan Sum,Sum,Sum,so’m,0,2,FALSE
+VED,926,Bolívar Soberano,Bolívar digital,Bolivar numérique,Bs.,0,2,FALSE
+VES,928,Bolívar Soberano,Bolívar soberano,Bolivar souverain,Bs.S,0,2,FALSE
+VND,704,Dong,Dong,Dông,₫,1,0,FALSE
+VUV,548,Vatu,Vatu,Vatu,Vt,0,0,FALSE
+WST,882,Tala,Tala,Tala,WS$,0,2,FALSE
+XAD,396,Arab Accounting Dinar,null,null,XAD,0,2,TRUE
+XAF,950,CFA Franc BEAC,Franco CFA (BEAC),Franc CFA (BEAC),FCFA,0,0,FALSE
+XAG,961,Silver,Plata,Argent,Ag,0,null,FALSE
+XAU,959,Gold,Oro,Or,Au,0,null,FALSE
+XBA,955,Bond Markets Unit European Composite Unit (EURCO),Unidad de mercados de obligaciones – Unidad compuesta europea (EURCO),Unité des marchés obligataires – Unité composite européenne (EURCO),XBA,0,null,FALSE
+XBB,956,Bond Markets Unit European Monetary Unit (E.M.U.-6),Unidad de mercados de obligaciones – Unidad monetaria europea (E.M.U.-6),Unité des marchés obligataires – Unité monétaire européenne (U.M.E.-6),XBB,0,null,FALSE
+XBC,957,Bond Markets Unit European Unit of Account 9 (E.U.A.-9),Unidad de mercados de obligaciones – Unidad de cuenta europea 9 (E.U.A.-9),Unité des marchés obligataires – Unité de compte européenne 9 (U.C.E.-9),XBC,0,null,FALSE
+XBD,958,Bond Markets Unit European Unit of Account 17 (E.U.A.-17),Unidad de mercados de obligaciones – Unidad de cuenta europea 17 (E.U.A.-17),Unité des marchés obligataires – Unité de compte européenne 17 (U.C.E.-17),XBD,0,null,FALSE
+XCD,951,East Caribbean Dollar,Dólar del Caribe Oriental,Dollar des Caraïbes orientales,EC$,0,2,FALSE
+XCG,532,Caribbean Guilder,Florín del Caribe,Florin des Caraïbes,XCG,0,2,FALSE
+XDR,960,SDR (Special Drawing Right),DEG (derechos especiales de giro),DTS (droit de tirage spécial),SDR,0,null,FALSE
+XOF,952,CFA Franc BCEAO,Franco CFA (BCEAO),Franc CFA (BCEAO),FCFA,0,0,FALSE
+XPD,964,Palladium,Paladio,Palladium,Pd,0,null,FALSE
+XPF,953,CFP Franc,Franco CFP,Franc CFP,₣,0,0,FALSE
+XPT,962,Platinum,Platino,Platine,Pt,0,null,FALSE
+XSU,994,Sucre,Sucre,Sucre,XSU,0,null,FALSE
+XTS,963,Testing purposes,Código reservado a efectos de ensayo,Code réservé spécifiquement à des fins d’essai,XTS,0,null,FALSE
+XUA,965,ADB Unit of Account,Unidad de cuenta del BAFD,Unité de compte de la BAD,XUA,0,null,FALSE
+XXX,999,No currency involved,Sin moneda,Sans monnaie,XXX,0,null,FALSE
+YER,886,Yemeni Rial,Riyal yemení,Riyal yéménite,﷼,1,2,FALSE
+ZAR,710,Rand,Rand,Rand,R,0,2,FALSE
+ZMW,967,Zambian Kwacha,Kuacha zambiano,Kwacha de Zambie,ZK,0,2,FALSE
+ZWG,924,Zimbabwe Gold,Oro de Zimbabue,Or du Zimbabwe,ZWG,0,2,FALSE
