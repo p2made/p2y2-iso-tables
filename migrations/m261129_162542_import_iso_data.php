@@ -1,12 +1,12 @@
 <?php
 
+use p2m\iso\internal\helpers\DataImportHelper;
 use yii\db\Migration;
 use yii\db\Query;
 
 /**
  * Imports the complete MVP dataset into empty ISO tables.
- * When copied into an application, configure @isoData to the package data directory.
- * Without that alias, uses ../data beside this sample's migrations directory.
+ * Loads bundled data through the Composer-autoloaded DataImportHelper.
  * safeDown deletes ALL rows in these reference tables; roll back only while unused.
  */
 class m261129_162542_import_iso_data extends Migration
@@ -35,27 +35,16 @@ class m261129_162542_import_iso_data extends Migration
 
 	public function safeUp()
 	{
-		$directory = Yii::getAlias('@isoData', false);
-		if ($directory === false) {
-			$directory = dirname(__DIR__) . '/data';
-		}
 		$data = [];
 		foreach (self::COLUMNS as $table => $columns) {
-			$file = $directory . '/' . $table . '.php';
-			if (!is_file($file)) {
-				throw new \RuntimeException('ISO data file not found: ' . $file);
-			}
-			$rows = require $file;
-			if (!is_array($rows) || !$rows) {
-				throw new \RuntimeException('Expected a non-empty data array: ' . $file);
-			}
+			$rows = DataImportHelper::load($table);
 			if ((new Query())->from('{{%' . $table . '}}')->exists($this->db)) {
 				throw new \RuntimeException('Import requires an empty table: ' . $table);
 			}
 			foreach ($rows as $row) {
 				if (!is_array($row) || array_diff($columns, array_keys($row))
 					|| array_diff(array_keys($row), $columns)) {
-					throw new \RuntimeException('Unexpected columns in ' . $file);
+					throw new \RuntimeException('Unexpected columns in ISO dataset: ' . $table);
 				}
 			}
 			$data[$table] = array_values($rows);
