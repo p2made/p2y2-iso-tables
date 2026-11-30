@@ -1,4 +1,12 @@
 <?php
+/**
+ * controllers/IsoCountryController.php
+ *
+ * @author Pedro Plowman
+ * @copyright Copyright &copy; Pedro Plowman, 2026
+ * @link https://github.com/p2made
+ * @license MIT
+ */
 
 namespace p2m\iso\controllers;
 
@@ -61,62 +69,6 @@ class IsoCountryController extends Controller
 	}
 
 	/**
-	 * Creates a new IsoCountry model.
-	 * If creation is successful, the browser will be redirected to the 'view' page.
-	 * @return string|\yii\web\Response
-	 */
-	public function actionCreate()
-	{
-		$model = new IsoCountry();
-
-		if ($this->request->isPost) {
-			if ($model->load($this->request->post()) && $model->save()) {
-				return $this->redirect(['view', 'alpha_2' => $model->alpha_2]);
-			}
-		} else {
-			$model->loadDefaultValues();
-		}
-
-		return $this->render('create', [
-			'model' => $model,
-		]);
-	}
-
-	/**
-	 * Updates an existing IsoCountry model.
-	 * If update is successful, the browser will be redirected to the 'view' page.
-	 * @param string $alpha_2 Alpha 2
-	 * @return string|\yii\web\Response
-	 * @throws NotFoundHttpException if the model cannot be found
-	 */
-	public function actionUpdate($alpha_2)
-	{
-		$model = $this->findModel($alpha_2);
-
-		if ($this->request->isPost && $model->load($this->request->post()) && $model->save()) {
-			return $this->redirect(['view', 'alpha_2' => $model->alpha_2]);
-		}
-
-		return $this->render('update', [
-			'model' => $model,
-		]);
-	}
-
-	/**
-	 * Deletes an existing IsoCountry model.
-	 * If deletion is successful, the browser will be redirected to the 'index' page.
-	 * @param string $alpha_2 Alpha 2
-	 * @return \yii\web\Response
-	 * @throws NotFoundHttpException if the model cannot be found
-	 */
-	public function actionDelete($alpha_2)
-	{
-		$this->findModel($alpha_2)->delete();
-
-		return $this->redirect(['index']);
-	}
-
-	/**
 	 * Finds the IsoCountry model based on its primary key value.
 	 * If the model is not found, a 404 HTTP exception will be thrown.
 	 * @param string $alpha_2 Alpha 2
@@ -129,6 +81,6 @@ class IsoCountryController extends Controller
 			return $model;
 		}
 
-		throw new NotFoundHttpException(Yii::t('app', 'The requested page does not exist.'));
+		throw new NotFoundHttpException(Yii::t('p2m/iso', 'The requested page does not exist.'));
 	}
 }

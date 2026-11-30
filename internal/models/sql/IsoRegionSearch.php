@@ -1,6 +1,6 @@
 <?php
 /**
- * IsoRegionSearch.php
+ * internal/models/sql/IsoRegionSearch.php
  *
  * @author Pedro Plowman
  * @copyright Copyright &copy; Pedro Plowman, 2026

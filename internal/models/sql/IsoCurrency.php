@@ -1,6 +1,6 @@
 <?php
 /**
- * IsoCurrency.php
+ * internal/models/sql/IsoCurrency.php
  *
  * @author Pedro Plowman
  * @copyright Copyright &copy; Pedro Plowman, 2026
@@ -26,7 +26,6 @@ use Yii;
  * @property int $marked_as_fund
  *
  * @property IsoCountry[] $countries
- * @property IsoCurrencyCountry[] $isoCurrencyCountries
  */
 class IsoCurrency extends \yii\db\ActiveRecord
 {
@@ -60,15 +59,15 @@ class IsoCurrency extends \yii\db\ActiveRecord
 	public function attributeLabels()
 	{
 		return [
-			'iso4217' => Yii::t('app', 'Iso4217'),
-			'numeric' => Yii::t('app', 'Numeric'),
-			'name_en' => Yii::t('app', 'Name En'),
-			'name_es' => Yii::t('app', 'Name Es'),
-			'name_fr' => Yii::t('app', 'Name Fr'),
-			'symbol' => Yii::t('app', 'Symbol'),
-			'suffix' => Yii::t('app', 'Suffix'),
-			'minor_unit' => Yii::t('app', 'Minor Unit'),
-			'marked_as_fund' => Yii::t('app', 'Marked As Fund'),
+			'iso4217' => Yii::t('p2m/iso', 'Iso4217'),
+			'numeric' => Yii::t('p2m/iso', 'Numeric'),
+			'name_en' => Yii::t('p2m/iso', 'Name En'),
+			'name_es' => Yii::t('p2m/iso', 'Name Es'),
+			'name_fr' => Yii::t('p2m/iso', 'Name Fr'),
+			'symbol' => Yii::t('p2m/iso', 'Symbol'),
+			'suffix' => Yii::t('p2m/iso', 'Suffix'),
+			'minor_unit' => Yii::t('p2m/iso', 'Minor Unit'),
+			'marked_as_fund' => Yii::t('p2m/iso', 'Marked As Fund'),
 		];
 	}
 
@@ -79,17 +78,8 @@ class IsoCurrency extends \yii\db\ActiveRecord
 	 */
 	public function getCountries()
 	{
-		return $this->hasMany(IsoCountry::class, ['alpha_2' => 'country_id'])->viaTable('p2_iso_currency_country', ['iso4217' => 'iso4217']);
-	}
-
-	/**
-	 * Gets query for [[IsoCurrencyCountries]].
-	 *
-	 * @return \yii\db\ActiveQuery|IsoCurrencyCountryQuery
-	 */
-	public function getIsoCurrencyCountries()
-	{
-		return $this->hasMany(IsoCurrencyCountry::class, ['iso4217' => 'iso4217']);
+		return $this->hasMany(IsoCountry::class, ['alpha_2' => 'country_id'])
+			->viaTable('{{%iso_currency_country}}', ['iso4217' => 'iso4217']);
 	}
 
 	/**

@@ -1,6 +1,6 @@
 <?php
 /**
- * IsoLanguageSearch.php
+ * internal/models/sql/IsoLanguageSearch.php
  *
  * @author Pedro Plowman
  * @copyright Copyright &copy; Pedro Plowman, 2026

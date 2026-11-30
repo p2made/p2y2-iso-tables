@@ -1,6 +1,6 @@
 <?php
 /**
- * IsoCountryQuery.php
+ * internal/models/sql/IsoCountryQuery.php
  *
  * @author Pedro Plowman
  * @copyright Copyright &copy; Pedro Plowman, 2026

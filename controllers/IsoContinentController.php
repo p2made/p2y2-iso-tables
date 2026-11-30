@@ -1,4 +1,12 @@
 <?php
+/**
+ * controllers/IsoContinentController.php
+ *
+ * @author Pedro Plowman
+ * @copyright Copyright &copy; Pedro Plowman, 2026
+ * @link https://github.com/p2made
+ * @license MIT
+ */
 
 namespace p2m\iso\controllers;
 
@@ -61,62 +69,6 @@ class IsoContinentController extends Controller
 	}
 
 	/**
-	 * Creates a new IsoContinent model.
-	 * If creation is successful, the browser will be redirected to the 'view' page.
-	 * @return string|\yii\web\Response
-	 */
-	public function actionCreate()
-	{
-		$model = new IsoContinent();
-
-		if ($this->request->isPost) {
-			if ($model->load($this->request->post()) && $model->save()) {
-				return $this->redirect(['view', 'continent_code' => $model->continent_code]);
-			}
-		} else {
-			$model->loadDefaultValues();
-		}
-
-		return $this->render('create', [
-			'model' => $model,
-		]);
-	}
-
-	/**
-	 * Updates an existing IsoContinent model.
-	 * If update is successful, the browser will be redirected to the 'view' page.
-	 * @param string $continent_code Continent Code
-	 * @return string|\yii\web\Response
-	 * @throws NotFoundHttpException if the model cannot be found
-	 */
-	public function actionUpdate($continent_code)
-	{
-		$model = $this->findModel($continent_code);
-
-		if ($this->request->isPost && $model->load($this->request->post()) && $model->save()) {
-			return $this->redirect(['view', 'continent_code' => $model->continent_code]);
-		}
-
-		return $this->render('update', [
-			'model' => $model,
-		]);
-	}
-
-	/**
-	 * Deletes an existing IsoContinent model.
-	 * If deletion is successful, the browser will be redirected to the 'index' page.
-	 * @param string $continent_code Continent Code
-	 * @return \yii\web\Response
-	 * @throws NotFoundHttpException if the model cannot be found
-	 */
-	public function actionDelete($continent_code)
-	{
-		$this->findModel($continent_code)->delete();
-
-		return $this->redirect(['index']);
-	}
-
-	/**
 	 * Finds the IsoContinent model based on its primary key value.
 	 * If the model is not found, a 404 HTTP exception will be thrown.
 	 * @param string $continent_code Continent Code
@@ -129,6 +81,6 @@ class IsoContinentController extends Controller
 			return $model;
 		}
 
-		throw new NotFoundHttpException(Yii::t('app', 'The requested page does not exist.'));
+		throw new NotFoundHttpException(Yii::t('p2m/iso', 'The requested page does not exist.'));
 	}
 }

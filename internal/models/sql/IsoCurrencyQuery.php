@@ -1,6 +1,6 @@
 <?php
 /**
- * IsoCurrencyQuery.php
+ * internal/models/sql/IsoCurrencyQuery.php
  *
  * @author Pedro Plowman
  * @copyright Copyright &copy; Pedro Plowman, 2026

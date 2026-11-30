@@ -1,6 +1,6 @@
 <?php
 /**
- * IsoLanguage.php
+ * internal/models/sql/IsoLanguage.php
  *
  * @author Pedro Plowman
  * @copyright Copyright &copy; Pedro Plowman, 2026
@@ -25,7 +25,6 @@ use Yii;
  * @property string $level
  *
  * @property IsoCountry[] $countries
- * @property IsoCountryLanguage[] $isoCountryLanguages
  */
 class IsoLanguage extends \yii\db\ActiveRecord
 {
@@ -59,14 +58,14 @@ class IsoLanguage extends \yii\db\ActiveRecord
 	public function attributeLabels()
 	{
 		return [
-			'iso639_3' => Yii::t('app', 'Iso639 3'),
-			'part2b' => Yii::t('app', 'Part2b'),
-			'part2t' => Yii::t('app', 'Part2t'),
-			'part1' => Yii::t('app', 'Part1'),
-			'ref_name' => Yii::t('app', 'Ref Name'),
-			'scope' => Yii::t('app', 'Scope'),
-			'language_type' => Yii::t('app', 'Language Type'),
-			'level' => Yii::t('app', 'Level'),
+			'iso639_3' => Yii::t('p2m/iso', 'Iso639 3'),
+			'part2b' => Yii::t('p2m/iso', 'Part2b'),
+			'part2t' => Yii::t('p2m/iso', 'Part2t'),
+			'part1' => Yii::t('p2m/iso', 'Part1'),
+			'ref_name' => Yii::t('p2m/iso', 'Ref Name'),
+			'scope' => Yii::t('p2m/iso', 'Scope'),
+			'language_type' => Yii::t('p2m/iso', 'Language Type'),
+			'level' => Yii::t('p2m/iso', 'Level'),
 		];
 	}
 
@@ -77,17 +76,8 @@ class IsoLanguage extends \yii\db\ActiveRecord
 	 */
 	public function getCountries()
 	{
-		return $this->hasMany(IsoCountry::class, ['alpha_2' => 'country_id'])->viaTable('p2_iso_country_language', ['iso639_3' => 'iso639_3']);
-	}
-
-	/**
-	 * Gets query for [[IsoCountryLanguages]].
-	 *
-	 * @return \yii\db\ActiveQuery|IsoCountryLanguageQuery
-	 */
-	public function getIsoCountryLanguages()
-	{
-		return $this->hasMany(IsoCountryLanguage::class, ['iso639_3' => 'iso639_3']);
+		return $this->hasMany(IsoCountry::class, ['alpha_2' => 'country_id'])
+			->viaTable('{{%iso_country_language}}', ['iso639_3' => 'iso639_3']);
 	}
 
 	/**

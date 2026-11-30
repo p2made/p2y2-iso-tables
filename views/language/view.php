@@ -15,7 +15,7 @@ use yii\widgets\DetailView;
 /** @var common\models\IsoLanguage $model */
 
 $this->title = $model->iso639_3;
-$this->params['breadcrumbs'][] = ['label' => Yii::t('app', 'Iso Languages'), 'url' => ['index']];
+$this->params['breadcrumbs'][] = ['label' => Yii::t('p2m/iso', 'Iso Languages'), 'url' => ['index']];
 $this->params['breadcrumbs'][] = $this->title;
 \yii\web\YiiAsset::register($this);
 ?>
@@ -24,11 +24,11 @@ $this->params['breadcrumbs'][] = $this->title;
 	<h1><?= Html::encode($this->title) ?></h1>
 
 	<p>
-		<?= Html::a(Yii::t('app', 'Update'), ['update', 'iso639_3' => $model->iso639_3], ['class' => 'btn btn-primary']) ?>
-		<?= Html::a(Yii::t('app', 'Delete'), ['delete', 'iso639_3' => $model->iso639_3], [
+		<?= Html::a(Yii::t('p2m/iso', 'Update'), ['update', 'iso639_3' => $model->iso639_3], ['class' => 'btn btn-primary']) ?>
+		<?= Html::a(Yii::t('p2m/iso', 'Delete'), ['delete', 'iso639_3' => $model->iso639_3], [
 			'class' => 'btn btn-danger',
 			'data' => [
-				'confirm' => Yii::t('app', 'Are you sure you want to delete this item?'),
+				'confirm' => Yii::t('p2m/iso', 'Are you sure you want to delete this item?'),
 				'method' => 'post',
 			],
 		]) ?>

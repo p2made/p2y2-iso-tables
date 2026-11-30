@@ -50,8 +50,8 @@ use yii\widgets\ActiveForm;
 	<?php // echo $form->field($model, 'intermediate_region_code') ?>
 
 	<div class="form-group">
-		<?= Html::submitButton(Yii::t('app', 'Search'), ['class' => 'btn btn-primary']) ?>
-		<?= Html::resetButton(Yii::t('app', 'Reset'), ['class' => 'btn btn-outline-secondary']) ?>
+		<?= Html::submitButton(Yii::t('p2m/iso', 'Search'), ['class' => 'btn btn-primary']) ?>
+		<?= Html::resetButton(Yii::t('p2m/iso', 'Reset'), ['class' => 'btn btn-outline-secondary']) ?>
 	</div>
 
 	<?php ActiveForm::end(); ?>

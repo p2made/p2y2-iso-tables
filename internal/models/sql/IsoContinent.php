@@ -1,6 +1,6 @@
 <?php
 /**
- * IsoContinent.php
+ * internal/models/sql/IsoContinent.php
  *
  * @author Pedro Plowman
  * @copyright Copyright &copy; Pedro Plowman, 2026
@@ -54,13 +54,13 @@ class IsoContinent extends \yii\db\ActiveRecord
 	public function attributeLabels()
 	{
 		return [
-			'continent_code' => Yii::t('app', 'Continent Code'),
-			'continent_en' => Yii::t('app', 'Continent En'),
-			'continent_fr' => Yii::t('app', 'Continent Fr'),
-			'continent_es' => Yii::t('app', 'Continent Es'),
-			'continent_ru' => Yii::t('app', 'Continent Ru'),
-			'continent_zh' => Yii::t('app', 'Continent Zh'),
-			'continent_ar' => Yii::t('app', 'Continent Ar'),
+			'continent_code' => Yii::t('p2m/iso', 'Continent Code'),
+			'continent_en' => Yii::t('p2m/iso', 'Continent En'),
+			'continent_fr' => Yii::t('p2m/iso', 'Continent Fr'),
+			'continent_es' => Yii::t('p2m/iso', 'Continent Es'),
+			'continent_ru' => Yii::t('p2m/iso', 'Continent Ru'),
+			'continent_zh' => Yii::t('p2m/iso', 'Continent Zh'),
+			'continent_ar' => Yii::t('p2m/iso', 'Continent Ar'),
 		];
 	}
 

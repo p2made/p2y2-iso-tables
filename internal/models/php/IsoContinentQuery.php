@@ -1,6 +1,6 @@
 <?php
 /**
- * IsoContinentQuery.php
+ * internal/models/php/IsoContinentQuery.php
  *
  * @author Pedro Plowman
  * @copyright Copyright &copy; Pedro Plowman, 2026

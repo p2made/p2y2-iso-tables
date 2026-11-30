@@ -1,6 +1,6 @@
 <?php
 /**
- * IsoCountry.php
+ * internal/models/sql/IsoCountry.php
  *
  * @author Pedro Plowman
  * @copyright Copyright &copy; Pedro Plowman, 2026
@@ -31,10 +31,8 @@ use Yii;
  *
  * @property IsoContinent $continentCode
  * @property IsoRegion $intermediateRegionCode
- * @property IsoCurrency[] $iso4217s
- * @property IsoLanguage[] $iso6393s
- * @property IsoCountryLanguage[] $isoCountryLanguages
- * @property IsoCurrencyCountry[] $isoCurrencyCountries
+ * @property IsoCurrency[] $currencies
+ * @property IsoLanguage[] $languages
  * @property IsoRegion $regionCode
  * @property IsoRegion $subRegionCode
  */
@@ -75,19 +73,19 @@ class IsoCountry extends \yii\db\ActiveRecord
 	public function attributeLabels()
 	{
 		return [
-			'alpha_3' => Yii::t('app', 'Alpha 3'),
-			'alpha_2' => Yii::t('app', 'Alpha 2'),
-			'numeric' => Yii::t('app', 'Numeric'),
-			'name_en' => Yii::t('app', 'Name En'),
-			'name_fr' => Yii::t('app', 'Name Fr'),
-			'name_es' => Yii::t('app', 'Name Es'),
-			'name_ru' => Yii::t('app', 'Name Ru'),
-			'name_zh' => Yii::t('app', 'Name Zh'),
-			'name_ar' => Yii::t('app', 'Name Ar'),
-			'continent_code' => Yii::t('app', 'Continent Code'),
-			'region_code' => Yii::t('app', 'Region Code'),
-			'sub_region_code' => Yii::t('app', 'Sub Region Code'),
-			'intermediate_region_code' => Yii::t('app', 'Intermediate Region Code'),
+			'alpha_3' => Yii::t('p2m/iso', 'Alpha 3'),
+			'alpha_2' => Yii::t('p2m/iso', 'Alpha 2'),
+			'numeric' => Yii::t('p2m/iso', 'Numeric'),
+			'name_en' => Yii::t('p2m/iso', 'Name En'),
+			'name_fr' => Yii::t('p2m/iso', 'Name Fr'),
+			'name_es' => Yii::t('p2m/iso', 'Name Es'),
+			'name_ru' => Yii::t('p2m/iso', 'Name Ru'),
+			'name_zh' => Yii::t('p2m/iso', 'Name Zh'),
+			'name_ar' => Yii::t('p2m/iso', 'Name Ar'),
+			'continent_code' => Yii::t('p2m/iso', 'Continent Code'),
+			'region_code' => Yii::t('p2m/iso', 'Region Code'),
+			'sub_region_code' => Yii::t('p2m/iso', 'Sub Region Code'),
+			'intermediate_region_code' => Yii::t('p2m/iso', 'Intermediate Region Code'),
 		];
 	}
 
@@ -131,24 +129,16 @@ class IsoCountry extends \yii\db\ActiveRecord
 		return $this->hasMany(IsoLanguage::class, ['iso639_3' => 'iso639_3'])->viaTable('p2_iso_country_language', ['country_id' => 'alpha_2']);
 	}
 
-	/**
-	 * Gets query for [[IsoCountryLanguages]].
-	 *
-	 * @return \yii\db\ActiveQuery|IsoCountryLanguageQuery
-	 */
-	public function getIsoCountryLanguages()
+	public function getCurrencies()
 	{
-		return $this->hasMany(IsoCountryLanguage::class, ['country_id' => 'alpha_2']);
+		return $this->hasMany(IsoCurrency::class, ['iso4217' => 'iso4217'])
+			->viaTable('{{%iso_currency_country}}', ['country_id' => 'alpha_2']);
 	}
 
-	/**
-	 * Gets query for [[IsoCurrencyCountries]].
-	 *
-	 * @return \yii\db\ActiveQuery|IsoCurrencyCountryQuery
-	 */
-	public function getIsoCurrencyCountries()
+	public function getLanguages()
 	{
-		return $this->hasMany(IsoCurrencyCountry::class, ['country_id' => 'alpha_2']);
+		return $this->hasMany(IsoLanguage::class, ['iso639_3' => 'iso639_3'])
+			->viaTable('{{%iso_country_language}}', ['country_id' => 'alpha_2']);
 	}
 
 	/**
@@ -179,5 +169,4 @@ class IsoCountry extends \yii\db\ActiveRecord
 	{
 		return new IsoCountryQuery(get_called_class());
 	}
-
 }

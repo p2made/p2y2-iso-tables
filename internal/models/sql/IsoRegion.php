@@ -1,6 +1,6 @@
 <?php
 /**
- * IsoRegion.php
+ * internal/models/sql/IsoRegion.php
  *
  * @author Pedro Plowman
  * @copyright Copyright &copy; Pedro Plowman, 2026
@@ -61,14 +61,14 @@ class IsoRegion extends \yii\db\ActiveRecord
 	public function attributeLabels()
 	{
 		return [
-			'region_code' => Yii::t('app', 'Region Code'),
-			'parent_region' => Yii::t('app', 'Parent Region'),
-			'region_name_en' => Yii::t('app', 'Region Name En'),
-			'region_name_fr' => Yii::t('app', 'Region Name Fr'),
-			'region_name_es' => Yii::t('app', 'Region Name Es'),
-			'region_name_ru' => Yii::t('app', 'Region Name Ru'),
-			'region_name_zh' => Yii::t('app', 'Region Name Zh'),
-			'region_name_ar' => Yii::t('app', 'Region Name Ar'),
+			'region_code' => Yii::t('p2m/iso', 'Region Code'),
+			'parent_region' => Yii::t('p2m/iso', 'Parent Region'),
+			'region_name_en' => Yii::t('p2m/iso', 'Region Name En'),
+			'region_name_fr' => Yii::t('p2m/iso', 'Region Name Fr'),
+			'region_name_es' => Yii::t('p2m/iso', 'Region Name Es'),
+			'region_name_ru' => Yii::t('p2m/iso', 'Region Name Ru'),
+			'region_name_zh' => Yii::t('p2m/iso', 'Region Name Zh'),
+			'region_name_ar' => Yii::t('p2m/iso', 'Region Name Ar'),
 		];
 	}
 
