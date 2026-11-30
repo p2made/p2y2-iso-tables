@@ -28,7 +28,7 @@ class IsoCurrencyCountry extends \yii\db\ActiveRecord
 	 */
 	public static function tableName()
 	{
-		return 'p2_iso_currency_country';
+		return '{{%iso_currency_country}}';
 	}
 
 	/**

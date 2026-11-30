@@ -28,7 +28,7 @@ class IsoCountryLanguage extends \yii\db\ActiveRecord
 	 */
 	public static function tableName()
 	{
-		return 'p2_iso_country_language';
+		return '{{%iso_country_language}}';
 	}
 
 	/**

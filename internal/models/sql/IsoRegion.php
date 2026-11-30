@@ -37,7 +37,7 @@ class IsoRegion extends \yii\db\ActiveRecord
 	 */
 	public static function tableName()
 	{
-		return 'p2_iso_region';
+		return '{{%iso_region}}';
 	}
 
 	/**

@@ -45,7 +45,7 @@ class IsoCountry extends \yii\db\ActiveRecord
 	 */
 	public static function tableName()
 	{
-		return 'p2_iso_country';
+		return '{{%iso_country}}';
 	}
 
 	/**
