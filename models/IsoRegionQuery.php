@@ -1,0 +1,20 @@
+<?php
+/**
+ * IsoRegionQuery.php
+ *
+ * @author Pedro Plowman
+ * @copyright Copyright &copy; Pedro Plowman, 2026
+ * @link https://github.com/p2made
+ * @license MIT
+ */
+
+namespace p2m\iso\models;
+
+/**
+ * This is the ActiveQuery class for [[IsoRegion]].
+ *
+ * @see IsoRegion
+ */
+class IsoRegionQuery
+{
+}

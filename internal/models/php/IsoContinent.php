@@ -1,0 +1,30 @@
+<?php
+/**
+ * IsoContinent.php
+ *
+ * @author Pedro Plowman
+ * @copyright Copyright &copy; Pedro Plowman, 2026
+ * @link https://github.com/p2made
+ * @license MIT
+ */
+
+namespace p2m\iso\internal\models\php;
+
+use Yii;
+
+/**
+ * This is the model class for table "p2_iso_continent".
+ *
+ * @property string $continent_code
+ * @property string $continent_en
+ * @property string $continent_fr
+ * @property string $continent_es
+ * @property string $continent_ru
+ * @property string $continent_zh
+ * @property string $continent_ar
+ *
+ * @property IsoCountry[] $isoCountries
+ */
+class IsoContinent
+{
+}
