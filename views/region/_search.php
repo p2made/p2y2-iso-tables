@@ -12,7 +12,7 @@ use yii\helpers\Html;
 use yii\widgets\ActiveForm;
 
 /** @var yii\web\View $this */
-/** @var common\models\IsoRegionSearch $model */
+/** @var p2m\iso\models\IsoRegionSearch $model */
 /** @var yii\widgets\ActiveForm $form */
 ?>
 
@@ -33,11 +33,11 @@ use yii\widgets\ActiveForm;
 
 	<?= $form->field($model, 'region_name_es') ?>
 
-	<?php // echo $form->field($model, 'region_name_ru') ?>
+	<?= $form->field($model, 'region_name_ru') ?>
 
-	<?php // echo $form->field($model, 'region_name_zh') ?>
+	<?= $form->field($model, 'region_name_zh') ?>
 
-	<?php // echo $form->field($model, 'region_name_ar') ?>
+	<?= $form->field($model, 'region_name_ar') ?>
 
 	<div class="form-group">
 		<?= Html::submitButton(Yii::t('p2m/iso', 'Search'), ['class' => 'btn btn-primary']) ?>

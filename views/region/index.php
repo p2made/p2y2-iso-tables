@@ -8,26 +8,20 @@
  * @license MIT
  */
 
-use models\IsoRegion;
 use yii\helpers\Html;
-use yii\helpers\Url;
 use yii\grid\ActionColumn;
 use yii\grid\GridView;
 
 /** @var yii\web\View $this */
-/** @var common\models\IsoRegionSearch $searchModel */
+/** @var p2m\iso\models\IsoRegionSearch $searchModel */
 /** @var yii\data\ActiveDataProvider $dataProvider */
 
-$this->title = Yii::t('p2m/iso', 'Iso Regions');
+$this->title = Yii::t('p2m/iso', 'ISO Regions');
 $this->params['breadcrumbs'][] = $this->title;
 ?>
 <div class="iso-region-index">
 
 	<h1><?= Html::encode($this->title) ?></h1>
-
-	<p>
-		<?= Html::a(Yii::t('p2m/iso', 'Create Iso Region'), ['create'], ['class' => 'btn btn-success']) ?>
-	</p>
 
 	<?php // echo $this->render('_search', ['model' => $searchModel]); ?>
 
@@ -42,9 +36,9 @@ $this->params['breadcrumbs'][] = $this->title;
 			'region_name_en',
 			'region_name_fr',
 			'region_name_es',
-			//'region_name_ru',
-			//'region_name_zh',
-			//'region_name_ar',
+			'region_name_ru',
+			'region_name_zh',
+			'region_name_ar',
 			[
 				'class' => ActionColumn::className(),
 				'urlCreator' => function ($action, IsoRegion $model, $key, $index, $column) {
@@ -53,6 +47,5 @@ $this->params['breadcrumbs'][] = $this->title;
 			],
 		],
 	]); ?>
-
 
 </div>

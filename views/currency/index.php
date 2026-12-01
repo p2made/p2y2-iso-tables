@@ -8,26 +8,20 @@
  * @license MIT
  */
 
-use models\IsoCurrency;
 use yii\helpers\Html;
-use yii\helpers\Url;
 use yii\grid\ActionColumn;
 use yii\grid\GridView;
 
 /** @var yii\web\View $this */
-/** @var common\models\IsoCurrencySearch $searchModel */
+/** @var p2m\iso\models\IsoCurrencySearch $searchModel */
 /** @var yii\data\ActiveDataProvider $dataProvider */
 
-$this->title = Yii::t('p2m/iso', 'Iso Currencies');
+$this->title = Yii::t('p2m/iso', 'ISO Currencies');
 $this->params['breadcrumbs'][] = $this->title;
 ?>
 <div class="iso-currency-index">
 
 	<h1><?= Html::encode($this->title) ?></h1>
-
-	<p>
-		<?= Html::a(Yii::t('p2m/iso', 'Create Iso Currency'), ['create'], ['class' => 'btn btn-success']) ?>
-	</p>
 
 	<?php // echo $this->render('_search', ['model' => $searchModel]); ?>
 
@@ -42,7 +36,7 @@ $this->params['breadcrumbs'][] = $this->title;
 			'name_en',
 			'name_es',
 			'name_fr',
-			//'symbol',
+			'symbol',
 			//'suffix',
 			//'minor_unit',
 			//'marked_as_fund',
@@ -54,6 +48,5 @@ $this->params['breadcrumbs'][] = $this->title;
 			],
 		],
 	]); ?>
-
 
 </div>

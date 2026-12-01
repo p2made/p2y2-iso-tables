@@ -12,7 +12,7 @@ use yii\helpers\Html;
 use yii\widgets\ActiveForm;
 
 /** @var yii\web\View $this */
-/** @var common\models\IsoContinentSearch $model */
+/** @var p2m\iso\models\IsoContinentSearch $model */
 /** @var yii\widgets\ActiveForm $form */
 ?>
 
@@ -33,9 +33,9 @@ use yii\widgets\ActiveForm;
 
 	<?= $form->field($model, 'continent_ru') ?>
 
-	<?php // echo $form->field($model, 'continent_zh') ?>
+	<?= $form->field($model, 'continent_zh') ?>
 
-	<?php // echo $form->field($model, 'continent_ar') ?>
+	<?= $form->field($model, 'continent_ar') ?>
 
 	<div class="form-group">
 		<?= Html::submitButton(Yii::t('p2m/iso', 'Search'), ['class' => 'btn btn-primary']) ?>

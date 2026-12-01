@@ -10,8 +10,8 @@
 
 namespace p2m\iso\controllers;
 
-use models\IsoRegion;
-use models\IsoRegionSearch;
+use p2m\iso\models\IsoRegion;
+use p2m\iso\models\IsoRegionSearch;
 use yii\web\Controller;
 use yii\web\NotFoundHttpException;
 use yii\filters\VerbFilter;

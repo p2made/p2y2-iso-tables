@@ -12,7 +12,7 @@ use yii\helpers\Html;
 use yii\widgets\ActiveForm;
 
 /** @var yii\web\View $this */
-/** @var common\models\IsoCurrencySearch $model */
+/** @var p2m\iso\models\IsoCurrencySearch $model */
 /** @var yii\widgets\ActiveForm $form */
 ?>
 
@@ -33,13 +33,13 @@ use yii\widgets\ActiveForm;
 
 	<?= $form->field($model, 'name_fr') ?>
 
-	<?php // echo $form->field($model, 'symbol') ?>
+	<?= $form->field($model, 'symbol') ?>
 
-	<?php // echo $form->field($model, 'suffix') ?>
+	<?= $form->field($model, 'suffix') ?>
 
-	<?php // echo $form->field($model, 'minor_unit') ?>
+	<?= $form->field($model, 'minor_unit') ?>
 
-	<?php // echo $form->field($model, 'marked_as_fund') ?>
+	<?= $form->field($model, 'marked_as_fund') ?>
 
 	<div class="form-group">
 		<?= Html::submitButton(Yii::t('p2m/iso', 'Search'), ['class' => 'btn btn-primary']) ?>

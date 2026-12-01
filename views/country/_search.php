@@ -12,7 +12,7 @@ use yii\helpers\Html;
 use yii\widgets\ActiveForm;
 
 /** @var yii\web\View $this */
-/** @var common\models\IsoCountrySearch $model */
+/** @var p2m\iso\models\IsoCountrySearch $model */
 /** @var yii\widgets\ActiveForm $form */
 ?>
 
@@ -33,21 +33,21 @@ use yii\widgets\ActiveForm;
 
 	<?= $form->field($model, 'name_fr') ?>
 
-	<?php // echo $form->field($model, 'name_es') ?>
+	<?= $form->field($model, 'name_es') ?>
 
-	<?php // echo $form->field($model, 'name_ru') ?>
+	<?= $form->field($model, 'name_ru') ?>
 
-	<?php // echo $form->field($model, 'name_zh') ?>
+	<?= $form->field($model, 'name_zh') ?>
 
-	<?php // echo $form->field($model, 'name_ar') ?>
+	<?= $form->field($model, 'name_ar') ?>
 
-	<?php // echo $form->field($model, 'continent_code') ?>
+	<?= $form->field($model, 'continent_code') ?>
 
-	<?php // echo $form->field($model, 'region_code') ?>
+	<?= $form->field($model, 'region_code') ?>
 
-	<?php // echo $form->field($model, 'sub_region_code') ?>
+	<?= $form->field($model, 'sub_region_code') ?>
 
-	<?php // echo $form->field($model, 'intermediate_region_code') ?>
+	<?= $form->field($model, 'intermediate_region_code') ?>
 
 	<div class="form-group">
 		<?= Html::submitButton(Yii::t('p2m/iso', 'Search'), ['class' => 'btn btn-primary']) ?>

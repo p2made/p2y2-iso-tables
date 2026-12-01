@@ -109,26 +109,6 @@ class IsoCountry extends \yii\db\ActiveRecord
 		return $this->hasOne(IsoRegion::class, ['region_code' => 'intermediate_region_code']);
 	}
 
-	/**
-	 * Gets query for [[Iso4217s]].
-	 *
-	 * @return \yii\db\ActiveQuery|IsoCurrencyQuery
-	 */
-	public function getIso4217s()
-	{
-		return $this->hasMany(IsoCurrency::class, ['iso4217' => 'iso4217'])->viaTable('p2_iso_currency_country', ['country_id' => 'alpha_2']);
-	}
-
-	/**
-	 * Gets query for [[Iso6393s]].
-	 *
-	 * @return \yii\db\ActiveQuery|IsoLanguageQuery
-	 */
-	public function getIso6393s()
-	{
-		return $this->hasMany(IsoLanguage::class, ['iso639_3' => 'iso639_3'])->viaTable('p2_iso_country_language', ['country_id' => 'alpha_2']);
-	}
-
 	public function getCurrencies()
 	{
 		return $this->hasMany(IsoCurrency::class, ['iso4217' => 'iso4217'])

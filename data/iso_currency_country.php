@@ -1,7 +1,12 @@
 <?php
-
-# p2y2-iso-tables/data/iso_currency_country.php
-
+/**
+ * data/iso_currency_country.php
+ *
+ * @author Pedro Plowman
+ * @copyright Copyright &copy; Pedro Plowman, 2026
+ * @link https://github.com/p2made
+ * @license MIT
+ */
 
 return [
 	['iso4217' => 'AED', 'country_id' => 'AE'],

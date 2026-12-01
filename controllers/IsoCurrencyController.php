@@ -10,8 +10,8 @@
 
 namespace p2m\iso\controllers;
 
-use models\IsoCurrency;
-use models\IsoCurrencySearch;
+use p2m\iso\models\IsoCurrency;
+use p2m\iso\models\IsoCurrencySearch;
 use yii\web\Controller;
 use yii\web\NotFoundHttpException;
 use yii\filters\VerbFilter;

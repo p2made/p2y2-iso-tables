@@ -8,26 +8,20 @@
  * @license MIT
  */
 
-use models\IsoCountry;
 use yii\helpers\Html;
-use yii\helpers\Url;
 use yii\grid\ActionColumn;
 use yii\grid\GridView;
 
 /** @var yii\web\View $this */
-/** @var common\models\IsoCountrySearch $searchModel */
+/** @var p2m\iso\models\IsoCountrySearch $searchModel */
 /** @var yii\data\ActiveDataProvider $dataProvider */
 
-$this->title = Yii::t('p2m/iso', 'Iso Countries');
+$this->title = Yii::t('p2m/iso', 'ISO Countries');
 $this->params['breadcrumbs'][] = $this->title;
 ?>
 <div class="iso-country-index">
 
 	<h1><?= Html::encode($this->title) ?></h1>
-
-	<p>
-		<?= Html::a(Yii::t('p2m/iso', 'Create Iso Country'), ['create'], ['class' => 'btn btn-success']) ?>
-	</p>
 
 	<?php // echo $this->render('_search', ['model' => $searchModel]); ?>
 
@@ -42,10 +36,10 @@ $this->params['breadcrumbs'][] = $this->title;
 			'numeric',
 			'name_en',
 			'name_fr',
-			//'name_es',
-			//'name_ru',
-			//'name_zh',
-			//'name_ar',
+			'name_es',
+			'name_ru',
+			'name_zh',
+			'name_ar',
 			//'continent_code',
 			//'region_code',
 			//'sub_region_code',
@@ -58,6 +52,5 @@ $this->params['breadcrumbs'][] = $this->title;
 			],
 		],
 	]); ?>
-
 
 </div>

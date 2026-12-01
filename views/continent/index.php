@@ -8,26 +8,20 @@
  * @license MIT
  */
 
-use models\IsoContinent;
 use yii\helpers\Html;
-use yii\helpers\Url;
 use yii\grid\ActionColumn;
 use yii\grid\GridView;
 
 /** @var yii\web\View $this */
-/** @var common\models\IsoContinentSearch $searchModel */
+/** @var p2m\iso\models\IsoContinentSearch $searchModel */
 /** @var yii\data\ActiveDataProvider $dataProvider */
 
-$this->title = Yii::t('p2m/iso', 'Iso Continents');
+$this->title = Yii::t('p2m/iso', 'ISO Continents');
 $this->params['breadcrumbs'][] = $this->title;
 ?>
 <div class="iso-continent-index">
 
 	<h1><?= Html::encode($this->title) ?></h1>
-
-	<p>
-		<?= Html::a(Yii::t('p2m/iso', 'Create Iso Continent'), ['create'], ['class' => 'btn btn-success']) ?>
-	</p>
 
 	<?php // echo $this->render('_search', ['model' => $searchModel]); ?>
 
@@ -42,8 +36,8 @@ $this->params['breadcrumbs'][] = $this->title;
 			'continent_fr',
 			'continent_es',
 			'continent_ru',
-			//'continent_zh',
-			//'continent_ar',
+			'continent_zh',
+			'continent_ar',
 			[
 				'class' => ActionColumn::className(),
 				'urlCreator' => function ($action, IsoContinent $model, $key, $index, $column) {
@@ -52,6 +46,5 @@ $this->params['breadcrumbs'][] = $this->title;
 			],
 		],
 	]); ?>
-
 
 </div>

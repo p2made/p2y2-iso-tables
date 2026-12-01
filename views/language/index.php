@@ -8,26 +8,20 @@
  * @license MIT
  */
 
-use models\IsoLanguage;
 use yii\helpers\Html;
-use yii\helpers\Url;
 use yii\grid\ActionColumn;
 use yii\grid\GridView;
 
 /** @var yii\web\View $this */
-/** @var common\models\IsoLanguageSearch $searchModel */
+/** @var p2m\iso\models\IsoLanguageSearch $searchModel */
 /** @var yii\data\ActiveDataProvider $dataProvider */
 
-$this->title = Yii::t('p2m/iso', 'Iso Languages');
+$this->title = Yii::t('p2m/iso', 'ISO Languages');
 $this->params['breadcrumbs'][] = $this->title;
 ?>
 <div class="iso-language-index">
 
 	<h1><?= Html::encode($this->title) ?></h1>
-
-	<p>
-		<?= Html::a(Yii::t('p2m/iso', 'Create Iso Language'), ['create'], ['class' => 'btn btn-success']) ?>
-	</p>
 
 	<?php // echo $this->render('_search', ['model' => $searchModel]); ?>
 
@@ -42,9 +36,9 @@ $this->params['breadcrumbs'][] = $this->title;
 			'part2t',
 			'part1',
 			'ref_name',
-			//'scope',
-			//'language_type',
-			//'level',
+			'scope',
+			'language_type',
+			'level',
 			[
 				'class' => ActionColumn::className(),
 				'urlCreator' => function ($action, IsoLanguage $model, $key, $index, $column) {
@@ -53,6 +47,5 @@ $this->params['breadcrumbs'][] = $this->title;
 			],
 		],
 	]); ?>
-
 
 </div>

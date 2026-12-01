@@ -12,7 +12,7 @@ use yii\helpers\Html;
 use yii\widgets\ActiveForm;
 
 /** @var yii\web\View $this */
-/** @var common\models\IsoLanguageSearch $model */
+/** @var p2m\iso\models\IsoLanguageSearch $model */
 /** @var yii\widgets\ActiveForm $form */
 ?>
 
@@ -33,11 +33,11 @@ use yii\widgets\ActiveForm;
 
 	<?= $form->field($model, 'ref_name') ?>
 
-	<?php // echo $form->field($model, 'scope') ?>
+	<?= $form->field($model, 'scope') ?>
 
-	<?php // echo $form->field($model, 'language_type') ?>
+	<?= $form->field($model, 'language_type') ?>
 
-	<?php // echo $form->field($model, 'level') ?>
+	<?= $form->field($model, 'level') ?>
 
 	<div class="form-group">
 		<?= Html::submitButton(Yii::t('p2m/iso', 'Search'), ['class' => 'btn btn-primary']) ?>

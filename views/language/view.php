@@ -12,7 +12,7 @@ use yii\helpers\Html;
 use yii\widgets\DetailView;
 
 /** @var yii\web\View $this */
-/** @var common\models\IsoLanguage $model */
+/** @var p2m\iso\models\IsoLanguage $model */
 
 $this->title = $model->iso639_3;
 $this->params['breadcrumbs'][] = ['label' => Yii::t('p2m/iso', 'Iso Languages'), 'url' => ['index']];
@@ -22,17 +22,6 @@ $this->params['breadcrumbs'][] = $this->title;
 <div class="iso-language-view">
 
 	<h1><?= Html::encode($this->title) ?></h1>
-
-	<p>
-		<?= Html::a(Yii::t('p2m/iso', 'Update'), ['update', 'iso639_3' => $model->iso639_3], ['class' => 'btn btn-primary']) ?>
-		<?= Html::a(Yii::t('p2m/iso', 'Delete'), ['delete', 'iso639_3' => $model->iso639_3], [
-			'class' => 'btn btn-danger',
-			'data' => [
-				'confirm' => Yii::t('p2m/iso', 'Are you sure you want to delete this item?'),
-				'method' => 'post',
-			],
-		]) ?>
-	</p>
 
 	<?= DetailView::widget([
 		'model' => $model,
