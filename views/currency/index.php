@@ -41,10 +41,8 @@ $this->params['breadcrumbs'][] = $this->title;
 			//'minor_unit',
 			//'marked_as_fund',
 			[
-				'class' => ActionColumn::className(),
-				'urlCreator' => function ($action, IsoCurrency $model, $key, $index, $column) {
-					return Url::toRoute([$action, 'iso4217' => $model->iso4217]);
-				 }
+				'class' => ActionColumn::class,
+				'template' => '{view}',
 			],
 		],
 	]); ?>

@@ -40,10 +40,8 @@ $this->params['breadcrumbs'][] = $this->title;
 			'language_type',
 			'level',
 			[
-				'class' => ActionColumn::className(),
-				'urlCreator' => function ($action, IsoLanguage $model, $key, $index, $column) {
-					return Url::toRoute([$action, 'iso639_3' => $model->iso639_3]);
-				 }
+				'class' => ActionColumn::class,
+				'template' => '{view}',
 			],
 		],
 	]); ?>

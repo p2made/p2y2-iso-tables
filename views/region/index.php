@@ -40,10 +40,8 @@ $this->params['breadcrumbs'][] = $this->title;
 			'region_name_zh',
 			'region_name_ar',
 			[
-				'class' => ActionColumn::className(),
-				'urlCreator' => function ($action, IsoRegion $model, $key, $index, $column) {
-					return Url::toRoute([$action, 'region_code' => $model->region_code]);
-				 }
+				'class' => ActionColumn::class,
+				'template' => '{view}',
 			],
 		],
 	]); ?>

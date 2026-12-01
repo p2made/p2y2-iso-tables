@@ -10,35 +10,17 @@
 
 namespace p2m\iso\controllers;
 
+use Yii;
 use p2m\iso\models\IsoContinent;
 use p2m\iso\models\IsoContinentSearch;
 use yii\web\Controller;
 use yii\web\NotFoundHttpException;
-use yii\filters\VerbFilter;
 
 /**
  * IsoContinentController implements the CRUD actions for IsoContinent model.
  */
 class IsoContinentController extends Controller
 {
-	/**
-	 * @inheritDoc
-	 */
-	public function behaviors()
-	{
-		return array_merge(
-			parent::behaviors(),
-			[
-				'verbs' => [
-					'class' => VerbFilter::className(),
-					'actions' => [
-						'delete' => ['POST'],
-					],
-				],
-			]
-		);
-	}
-
 	/**
 	 * Lists all IsoContinent models.
 	 *
@@ -57,30 +39,37 @@ class IsoContinentController extends Controller
 
 	/**
 	 * Displays a single IsoContinent model.
-	 * @param string $continent_code Continent Code
+	 * @param string $id Continent Code
 	 * @return string
 	 * @throws NotFoundHttpException if the model cannot be found
 	 */
-	public function actionView($continent_code)
+	public function actionView($id)
 	{
 		return $this->render('view', [
-			'model' => $this->findModel($continent_code),
+			'model' => $this->findModel($id),
 		]);
 	}
 
 	/**
 	 * Finds the IsoContinent model based on its primary key value.
 	 * If the model is not found, a 404 HTTP exception will be thrown.
-	 * @param string $continent_code Continent Code
+	 * @param string $id Continent Code
 	 * @return IsoContinent the loaded model
 	 * @throws NotFoundHttpException if the model cannot be found
 	 */
-	protected function findModel($continent_code)
+	protected function findModel($id)
 	{
-		if (($model = IsoContinent::findOne(['continent_code' => $continent_code])) !== null) {
+		if (($model = IsoContinent::findOne($id)) !== null) {
 			return $model;
 		}
 
-		throw new NotFoundHttpException(Yii::t('p2m/iso', 'The requested page does not exist.'));
+		throw new NotFoundHttpException(
+			Yii::t('p2m/iso', 'The requested page does not exist.')
+		);
+	}
+
+	public function getViewPath()
+	{
+		return dirname(__DIR__) . '/views/continent';
 	}
 }

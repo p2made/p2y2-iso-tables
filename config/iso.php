@@ -25,6 +25,17 @@ return [
 		],
 	],
 	'components' => [
+		'urlManager' => [
+			'class' => \yii\web\UrlManager::class,
+			'enablePrettyUrl' => true,
+			'showScriptName' => false,
+			'enableStrictParsing' => false,
+			'rules' => [
+				'iso' => 'site/index',
+				'iso/<table:country|language|currency|continent|region>/<id:[A-Za-z0-9]{2,3}>' => 'site/view',
+				'iso/<table:country|language|currency|continent|region>' => 'site/table',
+			],
+		],
 		'view' => [
 			'theme' => [
 				'class' => \yii\base\Theme::class,

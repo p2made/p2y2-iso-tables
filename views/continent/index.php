@@ -39,10 +39,8 @@ $this->params['breadcrumbs'][] = $this->title;
 			'continent_zh',
 			'continent_ar',
 			[
-				'class' => ActionColumn::className(),
-				'urlCreator' => function ($action, IsoContinent $model, $key, $index, $column) {
-					return Url::toRoute([$action, 'continent_code' => $model->continent_code]);
-				 }
+				'class' => ActionColumn::class,
+				'template' => '{view}',
 			],
 		],
 	]); ?>
