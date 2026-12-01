@@ -142,3 +142,4 @@ Tests create a fresh in-memory SQLite database and do not load site database con
 Version | Details
 --- | ---
 0.1-dev | SQL read access through public models, primary-key aliases, relations, developer browser and tests.
+
