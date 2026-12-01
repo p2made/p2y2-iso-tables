@@ -16,13 +16,13 @@ Use these reference records for consistent entered data, validation and menu lis
 From the Yii application directory, run:
 
 ```sh
-composer require p2made/p2y2-iso-tables dev-0.1-dev
+composer require p2made/p2y2-iso-tables dev-main
 ```
 
 Alternatively, add the package to the `require` section of `composer.json`:
 
 ```json
-        "p2made/p2y2-iso-tables": "dev-0.1-dev"
+        "p2made/p2y2-iso-tables": "dev-main"
 ```
 
 The package includes schema and data-import migrations. To apply them to the application's configured database:
