@@ -143,7 +143,6 @@ It’s a small way to give something back and help me keep useful bits coming. N
 
 ## 📜 Version history
 
-Date | Version | Details
----------- | ------- | -------
-2026-12-02 | 0.1-dev | SQL read access through public models, primary-key aliases, relations, developer browser and tests.
+* **2026-12-02** - 0.1-dev
+	- SQL read access through public models, primary-key aliases, relations, developer browser and tests.
 
