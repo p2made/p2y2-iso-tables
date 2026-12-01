@@ -27,6 +27,8 @@ use Yii;
  */
 class IsoContinent extends \yii\db\ActiveRecord
 {
+	use \p2m\iso\internal\models\PrimaryKeyAlias;
+
 	/**
 	 * {@inheritdoc}
 	 */

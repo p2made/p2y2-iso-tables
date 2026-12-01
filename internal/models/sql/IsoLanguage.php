@@ -28,6 +28,8 @@ use Yii;
  */
 class IsoLanguage extends \yii\db\ActiveRecord
 {
+	use \p2m\iso\internal\models\PrimaryKeyAlias;
+
 	/**
 	 * {@inheritdoc}
 	 */

@@ -29,6 +29,8 @@ use Yii;
  */
 class IsoCurrency extends \yii\db\ActiveRecord
 {
+	use \p2m\iso\internal\models\PrimaryKeyAlias;
+
 	/**
 	 * {@inheritdoc}
 	 */

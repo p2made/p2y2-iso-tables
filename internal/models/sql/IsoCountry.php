@@ -38,6 +38,8 @@ use Yii;
  */
 class IsoCountry extends \yii\db\ActiveRecord
 {
+	use \p2m\iso\internal\models\PrimaryKeyAlias;
+
 	/**
 	 * {@inheritdoc}
 	 */

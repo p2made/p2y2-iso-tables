@@ -32,6 +32,8 @@ use Yii;
  */
 class IsoRegion extends \yii\db\ActiveRecord
 {
+	use \p2m\iso\internal\models\PrimaryKeyAlias;
+
 	/**
 	 * {@inheritdoc}
 	 */
