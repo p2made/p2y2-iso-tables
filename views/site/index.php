@@ -16,7 +16,7 @@ use yii\helpers\Html;
 
 /** @var yii\web\View $this */
 /** @var array $datasets */
-$this->title = Yii::t('p2m/iso', 'ISO Data');
+$this->title = Yii::t('p2m/iso', 'p2y2 ISO Tables');
 ?>
 <div class="site-index">
 	<h1><?= Html::encode($this->title) ?></h1>
