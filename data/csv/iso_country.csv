@@ -1,0 +1,251 @@
+alpha_3,alpha_2,numeric,name_en,name_fr,name_es,name_ru,name_zh,name_ar,continent_code,region_code,sub_region_code,intermediate_region_code
+ABW,AW,533,Aruba,Aruba,Aruba,Аруба,阿鲁巴,أروبا,NA,019,419,029
+AFG,AF,004,Afghanistan,Afghanistan,Afganistán,Афганистан,阿富汗,أفغانستان,AS,142,034,null
+AGO,AO,024,Angola,Angola,Angola,Ангола,安哥拉,أنغولا,AF,002,202,017
+AIA,AI,660,Anguilla,Anguilla,Anguila,Ангилья,安圭拉,أنغويلا,NA,019,419,029
+ALA,AX,248,Åland Islands,Îles Åland,Islas Aland,Аландские о-ва,奥兰群岛,جزر آلاند,EU,150,154,null
+ALB,AL,008,Albania,Albanie,Albania,Албания,阿尔巴尼亚,ألبانيا,EU,150,039,null
+AND,AD,020,Andorra,Andorre,Andorra,Андорра,安道尔,أندورا,EU,150,039,null
+ARE,AE,784,United Arab Emirates,Émirats arabes unis,Emiratos Árabes Unidos,ОАЭ,阿拉伯联合酋长国,الإمارات العربية المتحدة,AS,142,145,null
+ARG,AR,032,Argentina,Argentine,Argentina,Аргентина,阿根廷,الأرجنتين,SA,019,419,005
+ARM,AM,051,Armenia,Arménie,Armenia,Армения,亚美尼亚,أرمينيا,AS,142,145,null
+ASM,AS,016,American Samoa,Samoa américaines,Samoa Americana,Американское Самоа,美属萨摩亚,ساموا الأمريكية,OC,009,061,null
+ATA,AQ,010,Antarctica,Antarctique,Antártida,Антарктида,南极洲,أنتاركتيكا,AN,null,null,null
+ATF,TF,260,French Southern and Antarctic Lands,Terres australes françaises,Territorios Australes Franceses,Французские Южные территории,法属南部领地,الأقاليم الجنوبية الفرنسية,AN,002,202,014
+ATG,AG,028,Antigua & Barbuda,Antigua-et-Barbuda,Antigua y Barbuda,Антигуа и Барбуда,安提瓜和巴布达,أنتيغوا وبربودا,NA,019,419,029
+AUS,AU,036,Australia,Australie,Australia,Австралия,澳大利亚,أستراليا,OC,009,053,null
+AUT,AT,040,Austria,Autriche,Austria,Австрия,奥地利,النمسا,EU,150,155,null
+AZE,AZ,031,Azerbaijan,Azerbaïdjan,Azerbaiyán,Азербайджан,阿塞拜疆,أذربيجان,AS,142,145,null
+BDI,BI,108,Burundi,Burundi,Burundi,Бурунди,布隆迪,بوروندي,AF,002,202,014
+BEL,BE,056,Belgium,Belgique,Bélgica,Бельгия,比利时,بلجيكا,EU,150,155,null
+BEN,BJ,204,Benin,Bénin,Benín,Бенин,贝宁,بنين,AF,002,202,011
+BES,BQ,535,Caribbean Netherlands,Pays-Bas caribéens,Caribe neerlandés,"Бонэйр, Синт-Эстатиус и Саба",荷属加勒比区,هولندا الكاريبية,NA,019,419,029
+BFA,BF,854,Burkina Faso,Burkina Faso,Burkina Faso,Буркина-Фасо,布基纳法索,بوركينا فاسو,AF,002,202,011
+BGD,BD,050,Bangladesh,Bangladesh,Bangladés,Бангладеш,孟加拉国,بنغلاديش,AS,142,034,null
+BGR,BG,100,Bulgaria,Bulgarie,Bulgaria,Болгария,保加利亚,بلغاريا,EU,150,151,null
+BHR,BH,048,Bahrain,Bahreïn,Baréin,Бахрейн,巴林,البحرين,AS,142,145,null
+BHS,BS,044,Bahamas,Bahamas,Bahamas,Багамы,巴哈马,جزر البهاما,NA,019,419,029
+BIH,BA,070,Bosnia & Herzegovina,Bosnie-Herzégovine,Bosnia y Herzegovina,Босния и Герцеговина,波斯尼亚和黑塞哥维那,البوسنة والهرسك,EU,150,039,null
+BLM,BL,652,St. Barthélemy,Saint-Barthélemy,San Bartolomé,Сен-Бартелеми,圣巴泰勒米,سان بارتليمي,NA,019,419,029
+BLR,BY,112,Belarus,Biélorussie,Bielorrusia,Беларусь,白俄罗斯,بيلاروس,EU,150,151,null
+BLZ,BZ,084,Belize,Belize,Belice,Белиз,伯利兹,بليز,NA,019,419,013
+BMU,BM,060,Bermuda,Bermudes,Bermudas,Бермудские о-ва,百慕大,برمودا,NA,019,021,null
+BOL,BO,068,Bolivia,Bolivie,Bolivia,Боливия,玻利维亚,بوليفيا,SA,019,419,005
+BRA,BR,076,Brazil,Brésil,Brasil,Бразилия,巴西,البرازيل,SA,019,419,005
+BRB,BB,052,Barbados,Barbade,Barbados,Барбадос,巴巴多斯,بربادوس,NA,019,419,029
+BRN,BN,096,Brunei,Brunei,Brunéi,Бруней,文莱,بروناي,AS,142,035,null
+BTN,BT,064,Bhutan,Bhoutan,Bután,Бутан,不丹,بوتان,AS,142,034,null
+BVT,BV,074,Bouvet Island,Île Bouvet,Isla Bouvet,о-в Буве,布韦岛,جزيرة بوفيه,AN,019,419,005
+BWA,BW,072,Botswana,Botswana,Botsuana,Ботсвана,博茨瓦纳,بوتسوانا,AF,002,202,018
+CAF,CF,140,Central African Republic,République centrafricaine,República Centroafricana,Центрально-Африканская Республика,中非共和国,جمهورية أفريقيا الوسطى,AF,002,202,017
+CAN,CA,124,Canada,Canada,Canadá,Канада,加拿大,كندا,NA,019,021,null
+CCK,CC,166,Cocos (Keeling) Islands,Îles Cocos,Islas Cocos,Кокосовые о-ва,科科斯（基林）群岛,جزر كوكوس (كيلينغ),AS,009,053,null
+CHE,CH,756,Switzerland,Suisse,Suiza,Швейцария,瑞士,سويسرا,EU,150,155,null
+CHL,CL,152,Chile,Chili,Chile,Чили,智利,تشيلي,SA,019,419,005
+CHN,CN,156,China,Chine,China,Китай,中国,الصين,AS,142,030,null
+CIV,CI,384,Côte d’Ivoire,Côte d’Ivoire,Côte d’Ivoire,Кот-д’Ивуар,科特迪瓦,ساحل العاج,AF,002,202,011
+CMR,CM,120,Cameroon,Cameroun,Camerún,Камерун,喀麦隆,الكاميرون,AF,002,202,017
+COD,CD,180,Congo - Kinshasa,Congo-Kinshasa,República Democrática del Congo,Конго - Киншаса,刚果（金）,الكونغو - كينشاسا,AF,002,202,017
+COG,CG,178,Congo - Brazzaville,Congo-Brazzaville,Congo,Конго - Браззавиль,刚果（布）,الكونغو - برازافيل,AF,002,202,017
+COK,CK,184,Cook Islands,Îles Cook,Islas Cook,о-ва Кука,库克群岛,جزر كوك,OC,009,061,null
+COL,CO,170,Colombia,Colombie,Colombia,Колумбия,哥伦比亚,كولومبيا,SA,019,419,005
+COM,KM,174,Comoros,Comores,Comoras,Коморы,科摩罗,جزر القمر,AF,002,202,014
+CPV,CV,132,Cape Verde,Cap-Vert,Cabo Verde,Кабо-Верде,佛得角,الرأس الأخضر,AF,002,202,011
+CRI,CR,188,Costa Rica,Costa Rica,Costa Rica,Коста-Рика,哥斯达黎加,كوستاريكا,NA,019,419,013
+CUB,CU,192,Cuba,Cuba,Cuba,Куба,古巴,كوبا,NA,019,419,029
+CUW,CW,531,Curaçao,Curaçao,Curazao,Кюрасао,库拉索,كوراساو,NA,019,419,029
+CXR,CX,162,Christmas Island,Île Christmas,Isla de Navidad,о-в Рождества,圣诞岛,جزيرة كريسماس,OC,009,053,null
+CYM,KY,136,Cayman Islands,Îles Caïmans,Islas Caimán,о-ва Кайман,开曼群岛,جزر كايمان,NA,019,419,029
+CYP,CY,196,Cyprus,Chypre,Chipre,Кипр,塞浦路斯,قبرص,EU,142,145,null
+CZE,CZ,203,Czechia,Tchéquie,Chequia,Чехия,捷克,التشيك,EU,150,151,null
+DEU,DE,276,Germany,Allemagne,Alemania,Германия,德国,ألمانيا,EU,150,155,null
+DJI,DJ,262,Djibouti,Djibouti,Yibuti,Джибути,吉布提,جيبوتي,AF,002,202,014
+DMA,DM,212,Dominica,Dominique,Dominica,Доминика,多米尼克,دومينيكا,NA,019,419,029
+DNK,DK,208,Denmark,Danemark,Dinamarca,Дания,丹麦,الدانمرك,EU,150,154,null
+DOM,DO,214,Dominican Republic,République dominicaine,República Dominicana,Доминиканская Республика,多米尼加共和国,جمهورية الدومينيكان,NA,019,419,029
+DZA,DZ,012,Algeria,Algérie,Argelia,Алжир,阿尔及利亚,الجزائر,AF,002,015,null
+ECU,EC,218,Ecuador,Équateur,Ecuador,Эквадор,厄瓜多尔,الإكوادور,SA,019,419,005
+EGY,EG,818,Egypt,Égypte,Egipto,Египет,埃及,مصر,AF,002,015,null
+ERI,ER,232,Eritrea,Érythrée,Eritrea,Эритрея,厄立特里亚,إريتريا,AF,002,202,014
+ESH,EH,732,Western Sahara,Sahara occidental,Sáhara Occidental,Западная Сахара,西撒哈拉,الصحراء الغربية,AF,002,015,null
+ESP,ES,724,Spain,Espagne,España,Испания,西班牙,إسبانيا,EU,150,039,null
+EST,EE,233,Estonia,Estonie,Estonia,Эстония,爱沙尼亚,إستونيا,EU,150,154,null
+ETH,ET,231,Ethiopia,Éthiopie,Etiopía,Эфиопия,埃塞俄比亚,إثيوبيا,AF,002,202,014
+FIN,FI,246,Finland,Finlande,Finlandia,Финляндия,芬兰,فنلندا,EU,150,154,null
+FJI,FJ,242,Fiji,Fidji,Fiyi,Фиджи,斐济,فيجي,OC,009,054,null
+FLK,FK,238,Falkland Islands,Îles Malouines,Islas Malvinas,Фолклендские о-ва,福克兰群岛,جزر فوكلاند,SA,019,419,005
+FRA,FR,250,France,France,Francia,Франция,法国,فرنسا,EU,150,155,null
+FRO,FO,234,Faroe Islands,Îles Féroé,Islas Feroe,Фарерские о-ва,法罗群岛,جزر فارو,EU,150,154,null
+FSM,FM,583,Micronesia,Micronésie,Micronesia,Федеративные Штаты Микронезии,密克罗尼西亚,ميكرونيزيا,OC,009,057,null
+GAB,GA,266,Gabon,Gabon,Gabón,Габон,加蓬,الغابون,AF,002,202,017
+GBR,GB,826,United Kingdom,Royaume-Uni,Reino Unido,Великобритания,英国,المملكة المتحدة,EU,150,154,null
+GEO,GE,268,Georgia,Géorgie,Georgia,Грузия,格鲁吉亚,جورجيا,AS,142,145,null
+GGY,GG,831,Guernsey,Guernesey,Guernesey,Гернси,根西岛,غيرنزي,EU,150,154,null
+GHA,GH,288,Ghana,Ghana,Ghana,Гана,加纳,غانا,AF,002,202,011
+GIB,GI,292,Gibraltar,Gibraltar,Gibraltar,Гибралтар,直布罗陀,جبل طارق,EU,150,039,null
+GIN,GN,324,Guinea,Guinée,Guinea,Гвинея,几内亚,غينيا,AF,002,202,011
+GLP,GP,312,Guadeloupe,Guadeloupe,Guadalupe,Гваделупа,瓜德罗普,غوادلوب,NA,019,419,029
+GMB,GM,270,Gambia,Gambie,Gambia,Гамбия,冈比亚,غامبيا,AF,002,202,011
+GNB,GW,624,Guinea-Bissau,Guinée-Bissau,Guinea-Bisáu,Гвинея-Бисау,几内亚比绍,غينيا بيساو,AF,002,202,011
+GNQ,GQ,226,Equatorial Guinea,Guinée équatoriale,Guinea Ecuatorial,Экваториальная Гвинея,赤道几内亚,غينيا الاستوائية,AF,002,202,017
+GRC,GR,300,Greece,Grèce,Grecia,Греция,希腊,اليونان,EU,150,039,null
+GRD,GD,308,Grenada,Grenade,Granada,Гренада,格林纳达,غرينادا,NA,019,419,029
+GRL,GL,304,Greenland,Groenland,Groenlandia,Гренландия,格陵兰,غرينلاند,NA,019,021,null
+GTM,GT,320,Guatemala,Guatemala,Guatemala,Гватемала,危地马拉,غواتيمالا,NA,019,419,013
+GUF,GF,254,French Guiana,Guyane française,Guayana Francesa,Французская Гвиана,法属圭亚那,غويانا الفرنسية,SA,019,419,005
+GUM,GU,316,Guam,Guam,Guam,Гуам,关岛,غوام,OC,009,057,null
+GUY,GY,328,Guyana,Guyana,Guyana,Гайана,圭亚那,غيانا,SA,019,419,005
+HKG,HK,344,Hong Kong,Hong Kong,Hong Kong,Гонконг,香港,هونغ كونغ,AS,142,030,null
+HMD,HM,334,Heard Island & McDonald Islands,Îles Heard-et-MacDonald,Islas Heard y McDonald,о-ва Херд и Макдональд,赫德岛和麦克唐纳群岛,جزيرة هيرد وجزر ماكدونالد,AN,009,053,null
+HND,HN,340,Honduras,Honduras,Honduras,Гондурас,洪都拉斯,هندوراس,NA,019,419,013
+HRV,HR,191,Croatia,Croatie,Croacia,Хорватия,克罗地亚,كرواتيا,EU,150,039,null
+HTI,HT,332,Haiti,Haïti,Haití,Гаити,海地,هايتي,NA,019,419,029
+HUN,HU,348,Hungary,Hongrie,Hungría,Венгрия,匈牙利,هنغاريا,EU,150,151,null
+IDN,ID,360,Indonesia,Indonésie,Indonesia,Индонезия,印度尼西亚,إندونيسيا,AS,142,035,null
+IMN,IM,833,Isle of Man,Île de Man,Isla de Man,о-в Мэн,马恩岛,جزيرة مان,EU,150,154,null
+IND,IN,356,India,Inde,India,Индия,印度,الهند,AS,142,034,null
+IOT,IO,086,British Indian Ocean Territory,Territoire britannique de l’océan Indien,Territorio Británico del Océano Índico,Британская территория в Индийском океане,英属印度洋领地,الإقليم البريطاني في المحيط الهندي,AS,002,202,014
+IRL,IE,372,Ireland,Irlande,Irlanda,Ирландия,爱尔兰,أيرلندا,EU,150,154,null
+IRN,IR,364,Iran,Iran,Irán,Иран,伊朗,إيران,AS,142,034,null
+IRQ,IQ,368,Iraq,Irak,Irak,Ирак,伊拉克,العراق,AS,142,145,null
+ISL,IS,352,Iceland,Islande,Islandia,Исландия,冰岛,آيسلندا,EU,150,154,null
+ISR,IL,376,Israel,Israël,Israel,Израиль,以色列,إسرائيل,AS,142,145,null
+ITA,IT,380,Italy,Italie,Italia,Италия,意大利,إيطاليا,EU,150,039,null
+JAM,JM,388,Jamaica,Jamaïque,Jamaica,Ямайка,牙买加,جامايكا,NA,019,419,029
+JEY,JE,832,Jersey,Jersey,Jersey,Джерси,泽西岛,جيرسي,EU,150,154,null
+JOR,JO,400,Jordan,Jordanie,Jordania,Иордания,约旦,الأردن,AS,142,145,null
+JPN,JP,392,Japan,Japon,Japón,Япония,日本,اليابان,AS,142,030,null
+KAZ,KZ,398,Kazakhstan,Kazakhstan,Kazajistán,Казахстан,哈萨克斯坦,كازاخستان,AS,142,143,null
+KEN,KE,404,Kenya,Kenya,Kenia,Кения,肯尼亚,كينيا,AF,002,202,014
+KGZ,KG,417,Kyrgyzstan,Kirghizstan,Kirguistán,Киргизия,吉尔吉斯斯坦,قيرغيزستان,AS,142,143,null
+KHM,KH,116,Cambodia,Cambodge,Camboya,Камбоджа,柬埔寨,كمبوديا,AS,142,035,null
+KIR,KI,296,Kiribati,Kiribati,Kiribati,Кирибати,基里巴斯,كيريباتي,OC,009,057,null
+KNA,KN,659,St. Kitts & Nevis,Saint-Christophe-et-Niévès,San Cristóbal y Nieves,Сент-Китс и Невис,圣基茨和尼维斯,سانت كيتس ونيفيس,NA,019,419,029
+KOR,KR,410,South Korea,Corée du Sud,Corea del Sur,Республика Корея,韩国,كوريا الجنوبية,AS,142,030,null
+KWT,KW,414,Kuwait,Koweït,Kuwait,Кувейт,科威特,الكويت,AS,142,145,null
+LAO,LA,418,Laos,Laos,Laos,Лаос,老挝,لاوس,AS,142,035,null
+LBN,LB,422,Lebanon,Liban,Líbano,Ливан,黎巴嫩,لبنان,AS,142,145,null
+LBR,LR,430,Liberia,Liberia,Liberia,Либерия,利比里亚,ليبيريا,AF,002,202,011
+LBY,LY,434,Libya,Libye,Libia,Ливия,利比亚,ليبيا,AF,002,015,null
+LCA,LC,662,St. Lucia,Sainte-Lucie,Santa Lucía,Сент-Люсия,圣卢西亚,سانت لوسيا,NA,019,419,029
+LIE,LI,438,Liechtenstein,Liechtenstein,Liechtenstein,Лихтенштейн,列支敦士登,ليختنشتاين,EU,150,155,null
+LKA,LK,144,Sri Lanka,Sri Lanka,Sri Lanka,Шри-Ланка,斯里兰卡,سريلانكا,AS,142,034,null
+LSO,LS,426,Lesotho,Lesotho,Lesoto,Лесото,莱索托,ليسوتو,AF,002,202,018
+LTU,LT,440,Lithuania,Lituanie,Lituania,Литва,立陶宛,ليتوانيا,EU,150,154,null
+LUX,LU,442,Luxembourg,Luxembourg,Luxemburgo,Люксембург,卢森堡,لوكسمبورغ,EU,150,155,null
+LVA,LV,428,Latvia,Lettonie,Letonia,Латвия,拉脱维亚,لاتفيا,EU,150,154,null
+MAC,MO,446,Macao,Macao,Macao,Макао,澳门,مكاو,AS,142,030,null
+MAF,MF,663,St. Martin,Saint-Martin,San Martín,Сен-Мартен,法属圣马丁,سان مارتن,NA,019,419,029
+MAR,MA,504,Morocco,Maroc,Marruecos,Марокко,摩洛哥,المغرب,AF,002,015,null
+MCO,MC,492,Monaco,Monaco,Mónaco,Монако,摩纳哥,موناكو,EU,150,155,null
+MDA,MD,498,Moldova,Moldavie,Moldavia,Молдова,摩尔多瓦,مولدوفا,EU,150,151,null
+MDG,MG,450,Madagascar,Madagascar,Madagascar,Мадагаскар,马达加斯加,مدغشقر,AF,002,202,014
+MDV,MV,462,Maldives,Maldives,Maldivas,Мальдивы,马尔代夫,جزر المالديف,AS,142,034,null
+MEX,MX,484,Mexico,Mexique,México,Мексика,墨西哥,المكسيك,NA,019,419,013
+MHL,MH,584,Marshall Islands,Îles Marshall,Islas Marshall,Маршалловы о-ва,马绍尔群岛,جزر مارشال,OC,009,057,null
+MKD,MK,807,North Macedonia,Macédoine du Nord,Macedonia del Norte,Северная Македония,北马其顿,مقدونيا الشمالية,EU,150,039,null
+MLI,ML,466,Mali,Mali,Mali,Мали,马里,مالي,AF,002,202,011
+MLT,MT,470,Malta,Malte,Malta,Мальта,马耳他,مالطا,EU,150,039,null
+MMR,MM,104,Myanmar (Burma),Myanmar (Birmanie),Myanmar (Birmania),Мьянма (Бирма),缅甸,ميانمار (بورما),AS,142,035,null
+MNE,ME,499,Montenegro,Monténégro,Montenegro,Черногория,黑山,الجبل الأسود,EU,150,039,null
+MNG,MN,496,Mongolia,Mongolie,Mongolia,Монголия,蒙古,منغوليا,AS,142,030,null
+MNP,MP,580,Northern Mariana Islands,Îles Mariannes du Nord,Islas Marianas del Norte,Северные Марианские о-ва,北马里亚纳群岛,جزر ماريانا الشمالية,OC,009,057,null
+MOZ,MZ,508,Mozambique,Mozambique,Mozambique,Мозамбик,莫桑比克,موزمبيق,AF,002,202,014
+MRT,MR,478,Mauritania,Mauritanie,Mauritania,Мавритания,毛里塔尼亚,موريتانيا,AF,002,202,011
+MSR,MS,500,Montserrat,Montserrat,Montserrat,Монтсеррат,蒙特塞拉特,مونتسرات,NA,019,419,029
+MTQ,MQ,474,Martinique,Martinique,Martinica,Мартиника,马提尼克,جزر المارتينيك,NA,019,419,029
+MUS,MU,480,Mauritius,Maurice,Mauricio,Маврикий,毛里求斯,موريشيوس,AF,002,202,014
+MWI,MW,454,Malawi,Malawi,Malaui,Малави,马拉维,ملاوي,AF,002,202,014
+MYS,MY,458,Malaysia,Malaisie,Malasia,Малайзия,马来西亚,ماليزيا,AS,142,035,null
+MYT,YT,175,Mayotte,Mayotte,Mayotte,Майотта,马约特,مايوت,AF,002,202,014
+NAM,NA,516,Namibia,Namibie,Namibia,Намибия,纳米比亚,ناميبيا,AF,002,202,018
+NCL,NC,540,New Caledonia,Nouvelle-Calédonie,Nueva Caledonia,Новая Каледония,新喀里多尼亚,كاليدونيا الجديدة,OC,009,054,null
+NER,NE,562,Niger,Niger,Níger,Нигер,尼日尔,النيجر,AF,002,202,011
+NFK,NF,574,Norfolk Island,Île Norfolk,Isla Norfolk,о-в Норфолк,诺福克岛,جزيرة نورفولك,OC,009,053,null
+NGA,NG,566,Nigeria,Nigeria,Nigeria,Нигерия,尼日利亚,نيجيريا,AF,002,202,011
+NIC,NI,558,Nicaragua,Nicaragua,Nicaragua,Никарагуа,尼加拉瓜,نيكاراغوا,NA,019,419,013
+NIU,NU,570,Niue,Niue,Niue,Ниуэ,纽埃,نيوي,OC,009,061,null
+NLD,NL,528,Netherlands,Pays-Bas,Países Bajos,Нидерланды,荷兰,هولندا,EU,150,155,null
+NOR,NO,578,Norway,Norvège,Noruega,Норвегия,挪威,النرويج,EU,150,154,null
+NPL,NP,524,Nepal,Népal,Nepal,Непал,尼泊尔,نيبال,AS,142,034,null
+NRU,NR,520,Nauru,Nauru,Nauru,Науру,瑙鲁,ناورو,OC,009,057,null
+NZL,NZ,554,New Zealand,Nouvelle-Zélande,Nueva Zelanda,Новая Зеландия,新西兰,نيوزيلندا,OC,009,053,null
+OMN,OM,512,Oman,Oman,Omán,Оман,阿曼,عُمان,AS,142,145,null
+PAK,PK,586,Pakistan,Pakistan,Pakistán,Пакистан,巴基斯坦,باكستان,AS,142,034,null
+PAN,PA,591,Panama,Panama,Panamá,Панама,巴拿马,بنما,NA,019,419,013
+PCN,PN,612,Pitcairn Islands,Îles Pitcairn,Islas Pitcairn,о-ва Питкэрн,皮特凯恩群岛,جزر بيتكيرن,OC,009,061,null
+PER,PE,604,Peru,Pérou,Perú,Перу,秘鲁,بيرو,SA,019,419,005
+PHL,PH,608,Philippines,Philippines,Filipinas,Филиппины,菲律宾,الفلبين,AS,142,035,null
+PLW,PW,585,Palau,Palaos,Palaos,Палау,帕劳,بالاو,OC,009,057,null
+PNG,PG,598,Papua New Guinea,Papouasie-Nouvelle-Guinée,Papúa Nueva Guinea,Папуа — Новая Гвинея,巴布亚新几内亚,بابوا غينيا الجديدة,OC,009,054,null
+POL,PL,616,Poland,Pologne,Polonia,Польша,波兰,بولندا,EU,150,151,null
+PRI,PR,630,Puerto Rico,Porto Rico,Puerto Rico,Пуэрто-Рико,波多黎各,بورتوريكو,NA,019,419,029
+PRK,KP,408,North Korea,Corée du Nord,Corea del Norte,КНДР,朝鲜,كوريا الشمالية,AS,142,030,null
+PRT,PT,620,Portugal,Portugal,Portugal,Португалия,葡萄牙,البرتغال,EU,150,039,null
+PRY,PY,600,Paraguay,Paraguay,Paraguay,Парагвай,巴拉圭,باراغواي,SA,019,419,005
+PSE,PS,275,Palestine,Palestine,Palestina,Палестина,巴勒斯坦,فلسطين,AS,142,145,null
+PYF,PF,258,French Polynesia,Polynésie française,Polinesia Francesa,Французская Полинезия,法属波利尼西亚,بولينيزيا الفرنسية,OC,009,061,null
+QAT,QA,634,Qatar,Qatar,Catar,Катар,卡塔尔,قطر,AS,142,145,null
+REU,RE,638,Réunion,La Réunion,Reunión,Реюньон,留尼汪,روينيون,AF,002,202,014
+ROU,RO,642,Romania,Roumanie,Rumanía,Румыния,罗马尼亚,رومانيا,EU,150,151,null
+RUS,RU,643,Russia,Russie,Rusia,Россия,俄罗斯,روسيا,EU,150,151,null
+RWA,RW,646,Rwanda,Rwanda,Ruanda,Руанда,卢旺达,رواندا,AF,002,202,014
+SAU,SA,682,Saudi Arabia,Arabie saoudite,Arabia Saudí,Саудовская Аравия,沙特阿拉伯,المملكة العربية السعودية,AS,142,145,null
+SDN,SD,729,Sudan,Soudan,Sudán,Судан,苏丹,السودان,AF,002,015,null
+SEN,SN,686,Senegal,Sénégal,Senegal,Сенегал,塞内加尔,السنغال,AF,002,202,011
+SGP,SG,702,Singapore,Singapour,Singapur,Сингапур,新加坡,سنغافورة,AS,142,035,null
+SGS,GS,239,South Georgia & South Sandwich Islands,Géorgie du Sud-et-les Îles Sandwich du Sud,Islas Georgia del Sur y Sandwich del Sur,Южная Георгия и Южные Сандвичевы о-ва,南乔治亚和南桑威奇群岛,جورجيا الجنوبية وجزر ساندويتش الجنوبية,AN,019,419,005
+SHN,SH,654,"St. Helena, Ascension & Tristan da Cunha",Sainte-Hélène,Santa Elena,о-в Св. Елены,圣赫勒拿,سانت هيلينا,AF,002,202,011
+SJM,SJ,744,Svalbard & Jan Mayen,Svalbard et Jan Mayen,Svalbard y Jan Mayen,Шпицберген и Ян-Майен,斯瓦尔巴和扬马延,سفالبارد وجان ماين,EU,150,154,null
+SLB,SB,090,Solomon Islands,Îles Salomon,Islas Salomón,Соломоновы о-ва,所罗门群岛,جزر سليمان,OC,009,054,null
+SLE,SL,694,Sierra Leone,Sierra Leone,Sierra Leona,Сьерра-Леоне,塞拉利昂,سيراليون,AF,002,202,011
+SLV,SV,222,El Salvador,Salvador,El Salvador,Сальвадор,萨尔瓦多,السلفادور,NA,019,419,013
+SMR,SM,674,San Marino,Saint-Marin,San Marino,Сан-Марино,圣马力诺,سان مارينو,EU,150,039,null
+SOM,SO,706,Somalia,Somalie,Somalia,Сомали,索马里,الصومال,AF,002,202,014
+SPM,PM,666,St. Pierre & Miquelon,Saint-Pierre-et-Miquelon,San Pedro y Miquelón,Сен-Пьер и Микелон,圣皮埃尔和密克隆群岛,سان بيير ومكويلون,NA,019,021,null
+SRB,RS,688,Serbia,Serbie,Serbia,Сербия,塞尔维亚,صربيا,EU,150,039,null
+SSD,SS,728,South Sudan,Soudan du Sud,Sudán del Sur,Южный Судан,南苏丹,جنوب السودان,AF,002,202,014
+STP,ST,678,São Tomé & Príncipe,Sao Tomé-et-Principe,Santo Tomé y Príncipe,Сан-Томе и Принсипи,圣多美和普林西比,ساو تومي وبرينسيبي,AF,002,202,017
+SUR,SR,740,Suriname,Suriname,Surinam,Суринам,苏里南,سورينام,SA,019,419,005
+SVK,SK,703,Slovakia,Slovaquie,Eslovaquia,Словакия,斯洛伐克,سلوفاكيا,EU,150,151,null
+SVN,SI,705,Slovenia,Slovénie,Eslovenia,Словения,斯洛文尼亚,سلوفينيا,EU,150,039,null
+SWE,SE,752,Sweden,Suède,Suecia,Швеция,瑞典,السويد,EU,150,154,null
+SWZ,SZ,748,Eswatini,Eswatini,Esuatini,Эсватини,斯威士兰,إسواتيني,AF,002,202,018
+SXM,SX,534,Sint Maarten,Saint-Martin (partie néerlandaise),Sint Maarten,Синт-Мартен,荷属圣马丁,سانت مارتن,NA,019,419,029
+SYC,SC,690,Seychelles,Seychelles,Seychelles,Сейшельские о-ва,塞舌尔,سيشل,AF,002,202,014
+SYR,SY,760,Syria,Syrie,Siria,Сирия,叙利亚,سوريا,AS,142,145,null
+TCA,TC,796,Turks & Caicos Islands,Îles Turques-et-Caïques,Islas Turcas y Caicos,Тёркс и Кайкос,特克斯和凯科斯群岛,جزر توركس وكايكوس,NA,019,419,029
+TCD,TD,148,Chad,Tchad,Chad,Чад,乍得,تشاد,AF,002,202,017
+TGO,TG,768,Togo,Togo,Togo,Того,多哥,توغو,AF,002,202,011
+THA,TH,764,Thailand,Thaïlande,Tailandia,Таиланд,泰国,تايلاند,AS,142,035,null
+TJK,TJ,762,Tajikistan,Tadjikistan,Tayikistán,Таджикистан,塔吉克斯坦,طاجيكستان,AS,142,143,null
+TKL,TK,772,Tokelau,Tokelau,Tokelau,Токелау,托克劳,توكيلاو,OC,009,061,null
+TKM,TM,795,Turkmenistan,Turkménistan,Turkmenistán,Туркменистан,土库曼斯坦,تركمانستان,AS,142,143,null
+TLS,TL,626,Timor-Leste,Timor oriental,Timor-Leste,Восточный Тимор,东帝汶,تيمور - ليشتي,OC,142,035,null
+TON,TO,776,Tonga,Tonga,Tonga,Тонга,汤加,تونغا,OC,009,061,null
+TTO,TT,780,Trinidad & Tobago,Trinité-et-Tobago,Trinidad y Tobago,Тринидад и Тобаго,特立尼达和多巴哥,ترينيداد وتوباغو,NA,019,419,029
+TUN,TN,788,Tunisia,Tunisie,Túnez,Тунис,突尼斯,تونس,AF,002,015,null
+TUR,TR,792,Türkiye,Turquie,Turquía,Турция,土耳其,تركيا,AS,142,145,null
+TUV,TV,798,Tuvalu,Tuvalu,Tuvalu,Тувалу,图瓦卢,توفالو,OC,009,061,null
+TWN,TW,158,Taiwan,Taïwan,Taiwán,Тайвань,台湾,تايوان,AS,142,030,null
+TZA,TZ,834,Tanzania,Tanzanie,Tanzania,Танзания,坦桑尼亚,تنزانيا,AF,002,202,014
+UGA,UG,800,Uganda,Ouganda,Uganda,Уганда,乌干达,أوغندا,AF,002,202,014
+UKR,UA,804,Ukraine,Ukraine,Ucrania,Украина,乌克兰,أوكرانيا,EU,150,151,null
+UMI,UM,581,U.S. Outlying Islands,Îles mineures éloignées des États-Unis,Islas menores alejadas de EE. UU.,Внешние малые о-ва (США),美国本土外小岛屿,جزر الولايات المتحدة النائية,OC,009,057,null
+URY,UY,858,Uruguay,Uruguay,Uruguay,Уругвай,乌拉圭,أورغواي,SA,019,419,005
+USA,US,840,United States,États-Unis,Estados Unidos,Соединенные Штаты,美国,الولايات المتحدة,NA,019,021,null
+UZB,UZ,860,Uzbekistan,Ouzbékistan,Uzbekistán,Узбекистан,乌兹别克斯坦,أوزبكستان,AS,142,143,null
+VAT,VA,336,Vatican City,État de la Cité du Vatican,Ciudad del Vaticano,Ватикан,梵蒂冈,الفاتيكان,EU,150,039,null
+VCT,VC,670,St. Vincent & Grenadines,Saint-Vincent-et-les Grenadines,San Vicente y las Granadinas,Сент-Винсент и Гренадины,圣文森特和格林纳丁斯,سانت فنسنت وجزر غرينادين,NA,019,419,029
+VEN,VE,862,Venezuela,Venezuela,Venezuela,Венесуэла,委内瑞拉,فنزويلا,SA,019,419,005
+VGB,VG,092,British Virgin Islands,Îles Vierges britanniques,Islas Vírgenes Británicas,Виргинские о-ва (Великобритания),英属维尔京群岛,جزر فيرجن البريطانية,NA,019,419,029
+VIR,VI,850,U.S. Virgin Islands,Îles Vierges des États-Unis,Islas Vírgenes de EE. UU.,Виргинские о-ва (США),美属维尔京群岛,جزر فيرجن الأمريكية,NA,019,419,029
+VNM,VN,704,Vietnam,Viêt Nam,Vietnam,Вьетнам,越南,فيتنام,AS,142,035,null
+VUT,VU,548,Vanuatu,Vanuatu,Vanuatu,Вануату,瓦努阿图,فانواتو,OC,009,054,null
+WLF,WF,876,Wallis & Futuna,Wallis-et-Futuna,Wallis y Futuna,Уоллис и Футуна,瓦利斯和富图纳,جزر والس وفوتونا,OC,009,061,null
+WSM,WS,882,Samoa,Samoa,Samoa,Самоа,萨摩亚,ساموا,OC,009,061,null
+XKX,XK,null,Kosovo,Kosovo,Kosovo,Косово,科索沃,كوسوفو,EU,150,null,null
+YEM,YE,887,Yemen,Yémen,Yemen,Йемен,也门,اليمن,AS,142,145,null
+ZAF,ZA,710,South Africa,Afrique du Sud,Sudáfrica,Южно-Африканская Республика,南非,جنوب أفريقيا,AF,002,202,018
+ZMB,ZM,894,Zambia,Zambie,Zambia,Замбия,赞比亚,زامبيا,AF,002,202,014
+ZWE,ZW,716,Zimbabwe,Zimbabwe,Zimbabue,Зимбабве,津巴布韦,زيمبابوي,AF,002,202,014
