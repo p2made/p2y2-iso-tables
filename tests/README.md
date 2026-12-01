@@ -10,9 +10,9 @@ There is no need to migrate the development site down or up to run these tests.
 In Terminal, run:
 
 ```sh
-ISO_TEST_VENDOR=/Users/pedro/Sites/yii_p2y2/p2-yii2/vendor \
-/opt/homebrew/bin/php /Users/pedro/Sites/yii_p2y2/p2-yii2/vendor/bin/phpunit \
--c /Users/pedro/Developer/Web/p2made/p2y2-iso-tables/tests/phpunit.xml
+ISO_TEST_VENDOR=./vendor \
+/opt/homebrew/bin/php ./vendor/bin/phpunit \
+-c ./vendor/p2made/p2y2-iso-tables/tests/phpunit.xml
 ```
 
 For another developer's installation, substitute their vendor and extension paths.
@@ -55,3 +55,7 @@ When implementing the PHP backend, reuse these public-behavior expectations for
 both backends and add equivalence checks for returned values and relations. Keep
 MySQL migration verification separate, using a dedicated disposable test database.
 Do not point this suite at the site's database.
+
+ISO_TEST_VENDOR=./vendor \
+/opt/homebrew/bin/php ./vendor/bin/phpunit \
+-c /Users/pedro/Developer/Web/p2made/p2y2-iso-tables/tests/phpunit.xml
