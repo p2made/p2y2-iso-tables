@@ -7,9 +7,7 @@ ISO code tables for Yii2 developers whose work has international scope.
 * ISO 4217 — currency codes
 * Continents, regions, and country–language and currency–country associations
 
-Use these reference records for consistent entered data, validation and menu lists. Public models provide read-only access. Application-specific settings, such as which languages a site supports, belong in the application's own tables and can reference the ISO codes.
-
-Because this is a reference data set, developers wanting to create a customised version of the data should do so in their own tables.
+Use these reference records for consistent entered data, validation and menu lists. Public models provide read-only access. Application-specific settings, such as which languages a site supports, belong in the application's own tables and can reference the ISO codes. Because this is a reference data set, developers wanting to create a customised version of the data should do so in their own tables.
 
 `0.1-dev` provides SQL-backed access. The resolver selects SQL when all seven reference tables exist and contain data. PHP fallback access is planned for `0.2-dev` and is not yet implemented.
 
