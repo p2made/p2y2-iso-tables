@@ -8,7 +8,10 @@
  * @license MIT
  */
 
-/** Optional developer browser. Merge only when the ISO preview is selected. */
+/**
+ * Optional developer browser.
+ * Merge only when the ISO preview is selected.
+ */
 
 return [
 	'name' => 'P2 ISO Data',

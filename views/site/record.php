@@ -1,4 +1,17 @@
 <?php
+/**
+ * views/site/record.php
+ *
+ * @author Pedro Plowman
+ * @copyright Copyright &copy; Pedro Plowman, 2026
+ * @link https://github.com/p2made
+ * @license MIT
+ */
+
+/**
+ * For test and demo browsing of p2y2-iso-tables data
+ */
+
 use yii\helpers\Html;
 use yii\widgets\DetailView;
 
