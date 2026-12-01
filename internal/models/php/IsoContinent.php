@@ -25,6 +25,21 @@ use Yii;
  *
  * @property IsoCountry[] $isoCountries
  */
-class IsoContinent
+class IsoContinent extends ReferenceRecord
 {
+	protected const DATASET = 'iso_continent';
+	protected const PRIMARY_KEY = 'continent_code';
+
+	public function attributeLabels()
+	{
+		return [
+			'continent_code' => Yii::t('p2m/iso', 'Continent Code'),
+			'continent_en' => Yii::t('p2m/iso', 'Continent En'),
+			'continent_fr' => Yii::t('p2m/iso', 'Continent Fr'),
+			'continent_es' => Yii::t('p2m/iso', 'Continent Es'),
+			'continent_ru' => Yii::t('p2m/iso', 'Continent Ru'),
+			'continent_zh' => Yii::t('p2m/iso', 'Continent Zh'),
+			'continent_ar' => Yii::t('p2m/iso', 'Continent Ar'),
+		];
+	}
 }

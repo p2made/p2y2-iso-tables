@@ -121,7 +121,7 @@ abstract class IsoModel extends Model
 	/** Wrap backend records, including related records, in their public classes. */
 	public static function wrap($value)
 	{
-		if ($value instanceof ActiveRecord) {
+		if ($value instanceof ActiveRecord || $value instanceof \p2m\iso\internal\models\php\ReferenceRecord) {
 			$name = (new ReflectionClass($value))->getShortName();
 			$class = 'p2m\\iso\\models\\' . $name;
 			if (!is_subclass_of($class, self::class)) {
