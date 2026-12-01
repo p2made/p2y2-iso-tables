@@ -141,6 +141,8 @@ If my work helps you earn a living, saves you time on a paid project, or becomes
 
 It’s a small way to give something back and help me keep useful bits coming. No obligation — I’m glad the work is useful to you.
 
+Over the years, I’ve had lovely messages from people using my work in projects far bigger than my own. It’s a pleasure to know these useful bits find a life beyond what I built them for.
+
 ## 📜 Version history
 
 * **2026-12-02** - 0.1-dev
