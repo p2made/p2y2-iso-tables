@@ -10,7 +10,9 @@
 
 namespace p2m\iso\models;
 
-/** Public search criteria for IsoRegion. */
+/**
+ * Public search criteria for IsoRegion.
+ */
 class IsoRegionSearch extends \p2m\iso\internal\models\IsoSearch
 {
 	protected const MODEL = IsoRegion::class;

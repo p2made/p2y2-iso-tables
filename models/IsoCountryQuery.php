@@ -10,7 +10,9 @@
 
 namespace p2m\iso\models;
 
-/** Public read-only query for IsoCountry. */
+/**
+ * Public read-only query for IsoCountry.
+ */
 class IsoCountryQuery extends \p2m\iso\internal\models\IsoQuery
 {
 }

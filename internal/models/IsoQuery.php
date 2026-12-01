@@ -16,7 +16,10 @@ use p2m\iso\internal\helpers\DataResolver;
 use yii\base\Component;
 use yii\db\QueryInterface;
 
-/** @internal Read-only query delegation compatible with ActiveDataProvider. */
+/**
+ * @internal Read-only query delegation
+ * compatible with ActiveDataProvider.
+ */
 abstract class IsoQuery extends Component implements QueryInterface
 {
 	private $query;

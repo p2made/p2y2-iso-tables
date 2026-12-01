@@ -13,7 +13,10 @@ namespace p2m\iso\internal\models;
 use yii\base\Model;
 use yii\data\ActiveDataProvider;
 
-/** @internal Mutable search criteria; the reference records remain immutable. */
+/**
+ * @internal Mutable search criteria;
+ * the reference records remain immutable.
+ */
 abstract class IsoSearch extends Model
 {
 	protected const MODEL = '';

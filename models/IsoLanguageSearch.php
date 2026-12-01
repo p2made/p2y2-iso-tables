@@ -10,7 +10,9 @@
 
 namespace p2m\iso\models;
 
-/** Public search criteria for IsoLanguage. */
+/**
+ * Public search criteria for IsoLanguage.
+ */
 class IsoLanguageSearch extends \p2m\iso\internal\models\IsoSearch
 {
 	protected const MODEL = IsoLanguage::class;

@@ -75,14 +75,4 @@ class IsoContinent extends \yii\db\ActiveRecord
 	{
 		return $this->hasMany(IsoCountry::class, ['continent_code' => 'continent_code']);
 	}
-
-	/**
-	 * {@inheritdoc}
-	 * @return IsoContinentQuery the active query used by this AR class.
-	 */
-	public static function find()
-	{
-		return new IsoContinentQuery(get_called_class());
-	}
-
 }

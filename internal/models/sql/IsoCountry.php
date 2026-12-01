@@ -142,13 +142,4 @@ class IsoCountry extends \yii\db\ActiveRecord
 	{
 		return $this->hasOne(IsoRegion::class, ['region_code' => 'sub_region_code']);
 	}
-
-	/**
-	 * {@inheritdoc}
-	 * @return IsoCountryQuery the active query used by this AR class.
-	 */
-	public static function find()
-	{
-		return new IsoCountryQuery(get_called_class());
-	}
 }

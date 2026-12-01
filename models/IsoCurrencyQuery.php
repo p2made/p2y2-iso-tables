@@ -10,7 +10,9 @@
 
 namespace p2m\iso\models;
 
-/** Public read-only query for IsoCurrency. */
+/**
+ * Public read-only query for IsoCurrency.
+ */
 class IsoCurrencyQuery extends \p2m\iso\internal\models\IsoQuery
 {
 }

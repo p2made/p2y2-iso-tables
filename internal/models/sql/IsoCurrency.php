@@ -83,14 +83,4 @@ class IsoCurrency extends \yii\db\ActiveRecord
 		return $this->hasMany(IsoCountry::class, ['alpha_2' => 'country_id'])
 			->viaTable('{{%iso_currency_country}}', ['iso4217' => 'iso4217']);
 	}
-
-	/**
-	 * {@inheritdoc}
-	 * @return IsoCurrencyQuery the active query used by this AR class.
-	 */
-	public static function find()
-	{
-		return new IsoCurrencyQuery(get_called_class());
-	}
-
 }

@@ -17,7 +17,10 @@ use yii\base\Model;
 use yii\base\InvalidCallException;
 use yii\db\ActiveRecord;
 
-/** @internal Shared read-only record facade. No backend object is exposed. */
+/**
+ * @internal Shared read-only record facade.
+ * No backend object is exposed.
+ */
 abstract class IsoModel extends Model
 {
 	use \p2m\iso\internal\models\PrimaryKeyAlias;

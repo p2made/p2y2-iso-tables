@@ -10,7 +10,9 @@
 
 namespace p2m\iso\models;
 
-/** Public read-only query for IsoLanguage. */
+/**
+ * Public read-only query for IsoLanguage.
+ */
 class IsoLanguageQuery extends \p2m\iso\internal\models\IsoQuery
 {
 }

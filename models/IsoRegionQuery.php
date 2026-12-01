@@ -10,7 +10,9 @@
 
 namespace p2m\iso\models;
 
-/** Public read-only query for IsoRegion. */
+/**
+ * Public read-only query for IsoRegion.
+ */
 class IsoRegionQuery extends \p2m\iso\internal\models\IsoQuery
 {
 }

@@ -123,14 +123,4 @@ class IsoRegion extends \yii\db\ActiveRecord
 	{
 		return $this->hasOne(IsoRegion::class, ['region_code' => 'parent_region']);
 	}
-
-	/**
-	 * {@inheritdoc}
-	 * @return IsoRegionQuery the active query used by this AR class.
-	 */
-	public static function find()
-	{
-		return new IsoRegionQuery(get_called_class());
-	}
-
 }

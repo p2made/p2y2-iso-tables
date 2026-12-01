@@ -81,14 +81,4 @@ class IsoLanguage extends \yii\db\ActiveRecord
 		return $this->hasMany(IsoCountry::class, ['alpha_2' => 'country_id'])
 			->viaTable('{{%iso_country_language}}', ['iso639_3' => 'iso639_3']);
 	}
-
-	/**
-	 * {@inheritdoc}
-	 * @return IsoLanguageQuery the active query used by this AR class.
-	 */
-	public static function find()
-	{
-		return new IsoLanguageQuery(get_called_class());
-	}
-
 }
