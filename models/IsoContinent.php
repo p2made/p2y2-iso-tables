@@ -15,6 +15,20 @@ namespace p2m\iso\models;
  * delegates to the selected backend.
  */
 
+/**
+ * This is the model class for table "p2_iso_continent".
+ *
+ * @property-read string $id (alias on $continent_code)
+ * @property-read string $continent_code
+ * @property-read string $continent_en
+ * @property-read string $continent_fr
+ * @property-read string $continent_es
+ * @property-read string $continent_ru
+ * @property-read string $continent_zh
+ * @property-read string $continent_ar
+ *
+ * @property-read IsoCountry[] $isoCountries
+ */
 class IsoContinent extends \p2m\iso\internal\models\IsoModel
 {
 	public function getIsoCountries()
