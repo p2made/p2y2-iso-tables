@@ -23,6 +23,11 @@ $this->params['breadcrumbs'][] = $this->title;
 <h1><?= Html::encode($this->title) ?></h1>
 <?= DetailView::widget([
 	'model' => $model,
+	'options' => [
+		'class' => 'table table-striped table-bordered detail-view',
+		'style' => 'table-layout: fixed; width: 100%; overflow-wrap: anywhere;',
+	],
+	'template' => '<tr><th style="width: 25%">{label}</th><td>{value}</td></tr>',
 	'attributes' => array_map(static function ($attribute) {
 		return ['attribute' => $attribute, 'format' => 'text'];
 	}, $model->attributes()),

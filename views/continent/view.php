@@ -25,7 +25,6 @@ $this->params['breadcrumbs'][] = $this->title;
 
 	<?= DetailView::widget([
 		'model' => $model,
-		'template' => '<tr><th style="width:25%">{label}</th><td>{value}</td></tr>',
 		'attributes' => [
 			'continent_code',
 			'continent_en',

@@ -43,19 +43,35 @@ NavBar::begin([
 	'brandLabel' => Yii::t('p2m/iso', 'ISO Data'), 'brandUrl' => ['/site/index'],
 	'options' => ['class' => 'navbar navbar-expand-lg navbar-dark bg-dark fixed-top'],
 ]);
-$items = [['label' => Yii::t('p2m/iso', 'Home'), 'url' => ['/site/index'], 'active' => Yii::$app->controller->action->id === 'index']];
-foreach (['country' => 'Countries', 'language' => 'Languages', 'currency' => 'Currencies', 'continent' => 'Continents', 'region' => 'Regions'] as $table => $label) {
-	$items[] = ['label' => Yii::t('p2m/iso', $label), 'url' => ['/site/table', 'table' => $table], 'active' => Yii::$app->request->get('table') === $table];
+$items = [];
+foreach ([
+	'country' => 'Countries',
+	'language' => 'Languages',
+	'currency' => 'Currencies',
+	'continent' => 'Continents',
+	'region' => 'Regions'
+] as $table => $label) {
+	$items[] = [
+		'label' => Yii::t('p2m/iso', $label),
+		'url' => ['/site/table', 'table' => $table],
+		'active' => Yii::$app->request->get('table') === $table
+	];
 }
 echo Nav::widget(['options' => ['class' => 'navbar-nav'], 'items' => $items]);
 NavBar::end();
 ?>
 </header>
 <main class="container flex-shrink-0">
-	<?= Breadcrumbs::widget(['homeLink' => ['label' => Yii::t('p2m/iso', 'ISO Data'), 'url' => ['/site/index']], 'links' => $this->params['breadcrumbs'] ?? []]) ?>
+	<?= Breadcrumbs::widget([
+		'homeLink' => ['label' => Yii::t('p2m/iso', 'ISO Data'),
+		'url' => ['/site/index']],
+		'links' => $this->params['breadcrumbs'] ?? []
+	]) ?>
 	<?= $content ?>
 </main>
-<footer class="mt-auto py-3 bg-light"><div class="container"><?= Html::encode(Yii::$app->name) ?></div></footer>
+<footer class="mt-auto py-3 bg-light">
+	<div class="container"><?= Html::encode(Yii::$app->name) ?></div>
+</footer>
 <?php $this->endBody() ?>
 </body>
 </html>
