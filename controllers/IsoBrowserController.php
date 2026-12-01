@@ -11,17 +11,17 @@
 namespace p2m\iso\controllers;
 
 use Yii;
-use p2m\iso\internal\models\sql\IsoContinent;
-use p2m\iso\internal\models\sql\IsoCountry;
-use p2m\iso\internal\models\sql\IsoCurrency;
-use p2m\iso\internal\models\sql\IsoLanguage;
-use p2m\iso\internal\models\sql\IsoRegion;
+use p2m\iso\models\IsoContinent;
+use p2m\iso\models\IsoCountry;
+use p2m\iso\models\IsoCurrency;
+use p2m\iso\models\IsoLanguage;
+use p2m\iso\models\IsoRegion;
 use yii\data\ActiveDataProvider;
 use yii\filters\VerbFilter;
 use yii\web\Controller;
 use yii\web\NotFoundHttpException;
 
-/** Optional read-only SQL browser, independent of the unfinished public facades. */
+/** Optional read-only browser using the public ISO model API. */
 class IsoBrowserController extends Controller
 {
 	private const DATASETS = [
@@ -108,10 +108,6 @@ class IsoBrowserController extends Controller
 			throw new NotFoundHttpException(Yii::t('p2m/iso', 'The requested dataset does not exist.'));
 		}
 		$dataset = self::DATASETS[$table];
-		$class = $dataset['class'];
-		if ($class::getDb()->getTableSchema($class::tableName()) === null) {
-			throw new NotFoundHttpException(Yii::t('p2m/iso', 'Import the ISO data before browsing this dataset.'));
-		}
 		return $dataset;
 	}
 }

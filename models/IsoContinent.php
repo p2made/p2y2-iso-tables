@@ -1,6 +1,6 @@
 <?php
 /**
- * IsoContinent.php
+ * models/IsoContinent.php
  *
  * @author Pedro Plowman
  * @copyright Copyright &copy; Pedro Plowman, 2026
@@ -10,21 +10,15 @@
 
 namespace p2m\iso\models;
 
-use Yii;
-
 /**
- * This is the model class for table "p2_iso_continent".
- *
- * @property string $continent_code
- * @property string $continent_en
- * @property string $continent_fr
- * @property string $continent_es
- * @property string $continent_ru
- * @property string $continent_zh
- * @property string $continent_ar
- *
- * @property IsoCountry[] $isoCountries
+ * Public read-only IsoContinent record;
+ * delegates to the selected backend.
  */
-class IsoContinent
+
+class IsoContinent extends \p2m\iso\internal\models\IsoModel
 {
+	public function getIsoCountries()
+	{
+		return $this->relation('isoCountries');
+	}
 }

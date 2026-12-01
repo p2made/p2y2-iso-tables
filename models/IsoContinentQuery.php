@@ -1,6 +1,6 @@
 <?php
 /**
- * IsoContinentQuery.php
+ * models/IsoContinentQuery.php
  *
  * @author Pedro Plowman
  * @copyright Copyright &copy; Pedro Plowman, 2026
@@ -10,11 +10,7 @@
 
 namespace p2m\iso\models;
 
-/**
- * This is the ActiveQuery class for [[IsoContinent]].
- *
- * @see IsoContinent
- */
-class IsoContinentQuery
+/** Public read-only query for IsoContinent. */
+class IsoContinentQuery extends \p2m\iso\internal\models\IsoQuery
 {
 }

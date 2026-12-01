@@ -32,8 +32,6 @@ abstract class DataResolver
 		'IsoCountry' => 'iso_country',
 		'IsoLanguage' => 'iso_language',
 		'IsoCurrency' => 'iso_currency',
-		'IsoCountryLanguage' => 'iso_country_language',
-		'IsoCurrencyCountry' => 'iso_currency_country',
 	];
 
 	private static $application;
@@ -74,7 +72,7 @@ abstract class DataResolver
 		$backend = self::PHP;
 		if ($db !== null) {
 			$available = true;
-			foreach (self::MODELS as $table) {
+			foreach (array_merge(array_values(self::MODELS), ['iso_country_language', 'iso_currency_country']) as $table) {
 				$table = '{{%' . $table . '}}';
 				// Refresh schema metadata when resolving, including after migrations.
 				if ($db->getTableSchema($table, true) === null

@@ -1,6 +1,6 @@
 <?php
 /**
- * IsoCurrency.php
+ * models/IsoCurrency.php
  *
  * @author Pedro Plowman
  * @copyright Copyright &copy; Pedro Plowman, 2026
@@ -10,24 +10,15 @@
 
 namespace p2m\iso\models;
 
-use Yii;
-
 /**
- * This is the model class for table "p2_iso_currency".
- *
- * @property string $iso4217
- * @property string $numeric
- * @property string $name_en
- * @property string|null $name_es
- * @property string|null $name_fr
- * @property string $symbol
- * @property int $suffix
- * @property int|null $minor_unit
- * @property int $marked_as_fund
- *
- * @property IsoCountry[] $countries
- * @property IsoCurrencyCountry[] $isoCurrencyCountries
+ * Public read-only IsoCurrency record;
+ * delegates to the selected backend.
  */
-class IsoCurrency
+
+class IsoCurrency extends \p2m\iso\internal\models\IsoModel
 {
+	public function getCountries()
+	{
+		return $this->relation('countries');
+	}
 }

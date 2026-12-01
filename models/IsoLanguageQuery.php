@@ -1,6 +1,6 @@
 <?php
 /**
- * IsoLanguageQuery.php
+ * models/IsoLanguageQuery.php
  *
  * @author Pedro Plowman
  * @copyright Copyright &copy; Pedro Plowman, 2026
@@ -10,11 +10,7 @@
 
 namespace p2m\iso\models;
 
-/**
- * This is the ActiveQuery class for [[IsoLanguage]].
- *
- * @see IsoLanguage
- */
-class IsoLanguageQuery
+/** Public read-only query for IsoLanguage. */
+class IsoLanguageQuery extends \p2m\iso\internal\models\IsoQuery
 {
 }

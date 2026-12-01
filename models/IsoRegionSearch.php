@@ -1,6 +1,6 @@
 <?php
 /**
- * IsoRegionSearch.php
+ * models/IsoRegionSearch.php
  *
  * @author Pedro Plowman
  * @copyright Copyright &copy; Pedro Plowman, 2026
@@ -10,13 +10,8 @@
 
 namespace p2m\iso\models;
 
-use yii\base\Model;
-use yii\data\ActiveDataProvider;
-use common\models\IsoRegion;
-
-/**
- * IsoRegionSearch represents the model behind the search form of `common\models\IsoRegion`.
- */
-class IsoRegionSearch extends IsoRegion
+/** Public search criteria for IsoRegion. */
+class IsoRegionSearch extends \p2m\iso\internal\models\IsoSearch
 {
+	protected const MODEL = IsoRegion::class;
 }

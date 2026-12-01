@@ -1,6 +1,6 @@
 <?php
 /**
- * IsoRegionQuery.php
+ * models/IsoRegionQuery.php
  *
  * @author Pedro Plowman
  * @copyright Copyright &copy; Pedro Plowman, 2026
@@ -10,11 +10,7 @@
 
 namespace p2m\iso\models;
 
-/**
- * This is the ActiveQuery class for [[IsoRegion]].
- *
- * @see IsoRegion
- */
-class IsoRegionQuery
+/** Public read-only query for IsoRegion. */
+class IsoRegionQuery extends \p2m\iso\internal\models\IsoQuery
 {
 }

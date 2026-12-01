@@ -1,6 +1,6 @@
 <?php
 /**
- * IsoLanguage.php
+ * models/IsoLanguage.php
  *
  * @author Pedro Plowman
  * @copyright Copyright &copy; Pedro Plowman, 2026
@@ -10,23 +10,15 @@
 
 namespace p2m\iso\models;
 
-use Yii;
-
 /**
- * This is the model class for table "p2_iso_language".
- *
- * @property string $iso639_3
- * @property string|null $part2b
- * @property string|null $part2t
- * @property string|null $part1
- * @property string $ref_name
- * @property string $scope
- * @property string $language_type
- * @property string $level
- *
- * @property IsoCountry[] $countries
- * @property IsoCountryLanguage[] $isoCountryLanguages
+ * Public read-only IsoLanguage record;
+ * delegates to the selected backend.
  */
-class IsoLanguage
+
+class IsoLanguage extends \p2m\iso\internal\models\IsoModel
 {
+	public function getCountries()
+	{
+		return $this->relation('countries');
+	}
 }
