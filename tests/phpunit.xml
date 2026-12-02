@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <phpunit bootstrap="bootstrap.php" colors="true" cacheResult="false" failOnRisky="true" failOnWarning="true">
     <testsuites>
-        <testsuite name="ISO"><file>IsoTest.php</file></testsuite>
+        <testsuite name="ISO"><file>IsoTest.php</file><file>PhpContinentTest.php</file><file>PhpCountryTest.php</file></testsuite>
     </testsuites>
 </phpunit>

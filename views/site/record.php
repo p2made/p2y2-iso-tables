@@ -13,6 +13,7 @@
  */
 
 use yii\helpers\Html;
+use p2m\iso\helpers\ReferenceDisplay;
 use yii\widgets\DetailView;
 
 /** @var yii\web\View $this */
@@ -28,7 +29,7 @@ $this->params['breadcrumbs'][] = $this->title;
 		'style' => 'table-layout: fixed; width: 100%; overflow-wrap: anywhere;',
 	],
 	'template' => '<tr><th style="width: 25%">{label}</th><td>{value}</td></tr>',
-	'attributes' => array_map(static function ($attribute) {
-		return ['attribute' => $attribute, 'format' => 'text'];
+	'attributes' => array_map(static function ($attribute) use ($table) {
+		return ReferenceDisplay::attribute($table, $attribute, true);
 	}, $model->attributes()),
 ]) ?>

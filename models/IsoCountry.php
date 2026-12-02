@@ -18,7 +18,7 @@ namespace p2m\iso\models;
 /**
  * This is the model class for table "p2_iso_country".
  *
- * @property-read string $id (alias on $alpha_3)
+ * @property-read string $id (alias on $alpha_2)
  * @property-read string $alpha_3
  * @property-read string $alpha_2
  * @property-read string|null $numeric

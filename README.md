@@ -1,17 +1,19 @@
-# p2y2-iso-tables
+# 🌐 p2y2-iso-tables
 
 ISO code tables for Yii2 developers whose work has international scope.
 
-* ISO 3166 — country codes
-* ISO 639 — language codes
-* ISO 4217 — currency codes
-* Continents, regions, and country–language and currency–country associations
+* 🗺️ ISO 3166 — country codes
+* 💬 ISO 639 — language codes
+* 💱 ISO 4217 — currency codes
+* 🔗 Continents, regions, and country–language and currency–country associations
+
+See [the data dictionary 📓](data/README.md) for full details of the data.
 
 Use these reference records for consistent entered data, validation and menu lists. Public models provide read-only access. Application-specific settings, such as which languages a site supports, belong in the application's own tables and can reference the ISO codes. Because this is a reference data set, developers wanting to create a customised version of the data should do so in their own tables.
 
-`0.1-dev` provides SQL-backed access. The resolver selects SQL when all seven reference tables exist and contain data. PHP fallback access is planned for `0.2-dev` and is not yet implemented.
+The public models support SQL and PHP-backed access. The resolver selects SQL when all seven reference tables exist and contain data; otherwise, it uses the bundled PHP data. Migrations are optional when using PHP-backed access.
 
-## Installation
+## 📦 Installation
 
 From the Yii application directory, run:
 
@@ -33,7 +35,7 @@ php yii migrate --migrationPath=@vendor/p2made/p2y2-iso-tables/migrations
 
 If these migrations have already been copied into the application's migration directory and applied, do not install them a second time. Table names respect the connection's `tablePrefix` setting, such as `p2_` (for my local test db).
 
-## Public models
+## 🧩 Public models
 
 Use classes in `p2m\iso\models`. Classes under `internal/` are implementation
 details and may change.
@@ -83,7 +85,7 @@ $items = \yii\helpers\ArrayHelper::map($countries, 'alpha_2', 'name_en');
 
 Record attributes cannot be assigned through the public models, and those models do not expose ActiveRecord persistence methods such as `save()` or `delete()`. Database permissions remain the application's responsibility.
 
-## Internationalisation
+## 🌍 Internationalisation
 
 Register the package's message category in the application configuration:
 
@@ -106,7 +108,7 @@ The category is used for attribute labels and browser interface messages. Messag
 
 Reference names are stored as data in the available language-specific columns; choose the appropriate column when constructing a list. ISO language records identify languages; selecting one does not install application translations or choose a region/script-specific locale for that language.
 
-## Developer browser
+## 🔎 Developer browser
 
 An optional configuration provides an index, searchable lists and record details for all five record types. Merge it into the web application configuration when selecting the ISO preview:
 
@@ -121,7 +123,7 @@ This path suits `frontend/config/main.php` in the Yii advanced template. Adjust 
 
 The preview replaces the `site` controller and maps application views to the package views, so enable it only when browsing the reference data. Open `/iso`, `/iso/country` or `/iso/country/AU`. Pretty URLs require the application's usual web-server rewrite configuration.
 
-## Tests
+## 🧪 Tests
 
 The suite lives entirely inside the extension. From the Yii application directory:
 
@@ -133,11 +135,20 @@ php ./vendor/bin/phpunit \
 
 Use the PHP executable appropriate to your installation, for example `/opt/homebrew/bin/php`. PHPUnit must be installed in that application's vendor directory, and PHP needs PDO SQLite.
 
-Tests create a fresh in-memory SQLite database and do not load site database configuration. The SQL baseline currently passes 8 tests with 50 assertions. See [the testing guide](tests/README.md) for coverage, limitations and individual test commands. MySQL foreign-key enforcement and the forthcoming PHP backend require separate coverage.
+SQL tests use a fresh in-memory SQLite database; PHP tests run without a database component. The suite currently passes 20 tests with 527 assertions. See [the testing guide](tests/README.md) for coverage, limitations and individual test commands. MySQL foreign-key enforcement requires separate verification.
 
-## Version history
+## ☕️ Buy me a coffee
 
-Version | Details
---- | ---
-0.1-dev | SQL read access through public models, primary-key aliases, relations, developer browser and tests.
+If my work helps you earn a living, saves you time on a paid project, or becomes part of something you sell, please consider [💛 buying me a coffee](https://buymeacoffee.com/p_squared).
+
+It’s a small way to give something back and help me keep useful bits coming. No obligation — I’m glad the work is useful to you.
+
+Over the years, I’ve had lovely messages from people using my work in projects far bigger than my own. It’s a pleasure to know these useful bits find a life beyond what I built them for.
+
+## 📜 Version history
+
+* **2026-12-02** - 0.1-dev
+	- SQL read access through public models, primary-key aliases, relations, developer browser and tests.
+* **2026-12-02** - 0.2-dev
+	- PHP read access through public models, improvements to developer browser.
 

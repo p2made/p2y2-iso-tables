@@ -35,7 +35,8 @@ abstract class IsoQuery extends Component implements QueryInterface
 			$query = $class::find();
 		}
 		$this->query = $query;
-		if ($query instanceof \yii\db\ActiveQueryInterface) {
+		if ($query instanceof \yii\db\ActiveQueryInterface
+			|| $query instanceof \p2m\iso\internal\models\php\ReferenceQuery) {
 			$this->multiple = $query->multiple;
 		}
 		parent::__construct($config);

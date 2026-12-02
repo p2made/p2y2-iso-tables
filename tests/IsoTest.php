@@ -137,6 +137,35 @@ final class IsoTest extends TestCase
         self::assertSame(DataResolver::PHP, DataResolver::backend());
     }
 
+	public function testCountryDataAndRelationsMatchBetweenSqlAndPhp(): void
+	{
+		$snapshot = static function (): array {
+			$result = [
+				'rows' => IsoCountry::find()->orderBy('alpha_2')->asArray()->all(),
+				'labels' => (new IsoCountry())->attributeLabels(),
+				'relations' => [],
+			];
+			foreach (IsoCountry::find()->orderBy('alpha_2')->all() as $country) {
+				$result['relations'][$country->id] = [
+					'continent' => $country->continentCode?->id,
+					'region' => $country->regionCode?->id,
+					'subRegion' => $country->subRegionCode?->id,
+					'intermediateRegion' => $country->intermediateRegionCode?->id,
+					'languages' => $country->getLanguages()->select('iso639_3')->orderBy('iso639_3')->column(),
+					'currencies' => $country->getCurrencies()->select('iso4217')->orderBy('iso4217')->column(),
+				];
+			}
+			return $result;
+		};
+		self::assertSame(DataResolver::SQL, DataResolver::backend());
+		$sql = $snapshot();
+		// Remove only this disposable test app's component; no site config is loaded.
+		Yii::$app->clear('db');
+		DataResolver::reset();
+		self::assertSame(DataResolver::PHP, DataResolver::backend());
+		self::assertSame($sql, $snapshot());
+	}
+
     public function testResolverWorksWithoutApplication(): void
     {
         Yii::$app = null;

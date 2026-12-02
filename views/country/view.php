@@ -9,6 +9,7 @@
  */
 
 use yii\helpers\Html;
+use p2m\iso\helpers\ReferenceDisplay;
 use yii\widgets\DetailView;
 
 /** @var yii\web\View $this */
@@ -35,10 +36,10 @@ $this->params['breadcrumbs'][] = $this->title;
 			'name_ru',
 			'name_zh',
 			'name_ar',
-			'continent_code',
-			'region_code',
-			'sub_region_code',
-			'intermediate_region_code',
+			ReferenceDisplay::attribute('country', 'continent_code'),
+			ReferenceDisplay::attribute('country', 'region_code'),
+			ReferenceDisplay::attribute('country', 'sub_region_code'),
+			ReferenceDisplay::attribute('country', 'intermediate_region_code'),
 		],
 	]) ?>
 

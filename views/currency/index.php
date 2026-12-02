@@ -9,6 +9,7 @@
  */
 
 use yii\helpers\Html;
+use p2m\iso\helpers\ReferenceDisplay;
 use yii\grid\ActionColumn;
 use yii\grid\GridView;
 
@@ -37,9 +38,9 @@ $this->params['breadcrumbs'][] = $this->title;
 			'name_es',
 			'name_fr',
 			'symbol',
-			//'suffix',
+			ReferenceDisplay::attribute('currency', 'suffix'),
 			//'minor_unit',
-			//'marked_as_fund',
+			ReferenceDisplay::attribute('currency', 'marked_as_fund'),
 			[
 				'class' => ActionColumn::class,
 				'template' => '{view}',

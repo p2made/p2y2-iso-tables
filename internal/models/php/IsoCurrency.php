@@ -26,8 +26,29 @@ use Yii;
  * @property int $marked_as_fund
  *
  * @property IsoCountry[] $countries
- * @property IsoCurrencyCountry[] $isoCurrencyCountries
  */
-class IsoCurrency
+class IsoCurrency extends ReferenceRecord
 {
+	protected const DATASET = 'iso_currency';
+	protected const PRIMARY_KEY = 'iso4217';
+
+	public function attributeLabels()
+	{
+		return [
+			'iso4217' => Yii::t('p2m/iso', 'Iso4217'),
+			'numeric' => Yii::t('p2m/iso', 'Numeric'),
+			'name_en' => Yii::t('p2m/iso', 'Name En'),
+			'name_es' => Yii::t('p2m/iso', 'Name Es'),
+			'name_fr' => Yii::t('p2m/iso', 'Name Fr'),
+			'symbol' => Yii::t('p2m/iso', 'Symbol'),
+			'suffix' => Yii::t('p2m/iso', 'Suffix'),
+			'minor_unit' => Yii::t('p2m/iso', 'Minor Unit'),
+			'marked_as_fund' => Yii::t('p2m/iso', 'Marked As Fund'),
+		];
+	}
+
+	public function getCountries()
+	{
+		return $this->viaDataset(IsoCountry::class, 'iso_currency_country', 'iso4217', 'iso4217', 'country_id', 'alpha_2');
+	}
 }

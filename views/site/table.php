@@ -13,6 +13,7 @@
  */
 
 use yii\helpers\Html;
+use p2m\iso\helpers\ReferenceDisplay;
 use yii\grid\GridView;
 use yii\grid\ActionColumn;
 
@@ -21,7 +22,9 @@ $this->title = Yii::t('p2m/iso', $dataset['label']);
 $this->params['breadcrumbs'][] = $this->title;
 $columns = [];
 foreach ($model->attributes() as $attribute) {
-	$columns[] = ['attribute' => $attribute, 'label' => $model->getAttributeLabel($attribute), 'format' => 'text'];
+	$column = ReferenceDisplay::attribute($table, $attribute, true);
+	$column['label'] = $model->getAttributeLabel($attribute);
+	$columns[] = $column;
 }
 $columns[] = [
 	'class' => ActionColumn::class,
