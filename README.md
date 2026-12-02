@@ -15,6 +15,8 @@ The public models support SQL and PHP-backed access. The resolver selects SQL wh
 
 ## 📦 Installation
 
+Like most p2y2 packages, `p2y2-iso-tables` depends on [p2y2-things](https://github.com/p2made/p2y2-things). Composer installs this dependency automatically.
+
 From the Yii application directory, run:
 
 ```sh
