@@ -42,4 +42,9 @@ class IsoContinent extends ReferenceRecord
 			'continent_ar' => Yii::t('p2m/iso', 'Continent Ar'),
 		];
 	}
+
+	public function getIsoCountries()
+	{
+		return $this->hasMany(IsoCountry::class, ['continent_code' => 'continent_code']);
+	}
 }

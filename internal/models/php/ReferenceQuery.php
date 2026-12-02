@@ -8,12 +8,17 @@ use yii\db\QueryInterface;
 use yii\db\QueryTrait;
 use yii\helpers\ArrayHelper;
 
-/** @internal Array-backed subset of Yii query operations; no SQL connection. */
+/**
+ * @internal Array-backed subset of Yii query operations;
+ * no SQL connection.
+ */
 final class ReferenceQuery extends Component implements QueryInterface
 {
 	use QueryTrait;
 
-	private $modelClass;
+	public $modelClass;
+	public $multiple = true;
+	private $relationCondition;
 	private $arrays = false;
 	private $columns;
 	private $unique = false;
@@ -22,6 +27,13 @@ final class ReferenceQuery extends Component implements QueryInterface
 	{
 		$this->modelClass = $modelClass;
 		parent::__construct($config);
+	}
+
+	/** Keep the parent link even when callers replace where() conditions. */
+	public function forRelation(array $condition): self
+	{
+		$this->relationCondition = $condition;
+		return $this;
 	}
 
 	public function asArray($value = true) { $this->arrays = $value; return $this; }
@@ -76,7 +88,7 @@ final class ReferenceQuery extends Component implements QueryInterface
 	{
 		if ($this->emulateExecution) { return []; }
 		$class = $this->modelClass;
-		$rows = array_values(array_filter($class::rows(), fn($row) => $this->matches($row, $this->where)));
+		$rows = array_values(array_filter($class::rows(), fn($row) => $this->matches($row, $this->relationCondition) && $this->matches($row, $this->where)));
 		if ($this->orderBy) {
 			ArrayHelper::multisort($rows, array_keys($this->orderBy), array_values($this->orderBy));
 		}
