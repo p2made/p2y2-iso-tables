@@ -7,9 +7,11 @@ ISO code tables for Yii2 developers whose work has international scope.
 * 💱 ISO 4217 — currency codes
 * 🔗 Continents, regions, and country–language and currency–country associations
 
+See [the data dictionary 📓](data/README.md) for full details of the data.
+
 Use these reference records for consistent entered data, validation and menu lists. Public models provide read-only access. Application-specific settings, such as which languages a site supports, belong in the application's own tables and can reference the ISO codes. Because this is a reference data set, developers wanting to create a customised version of the data should do so in their own tables.
 
-`0.1-dev` provides SQL-backed access. The resolver selects SQL when all seven reference tables exist and contain data. PHP fallback access is planned for `0.2-dev` and is not yet implemented.
+The public models support SQL and PHP-backed access. The resolver selects SQL when all seven reference tables exist and contain data; otherwise, it uses the bundled PHP data. Migrations are optional when using PHP-backed access.
 
 ## 📦 Installation
 
@@ -133,7 +135,7 @@ php ./vendor/bin/phpunit \
 
 Use the PHP executable appropriate to your installation, for example `/opt/homebrew/bin/php`. PHPUnit must be installed in that application's vendor directory, and PHP needs PDO SQLite.
 
-Tests create a fresh in-memory SQLite database and do not load site database configuration. The SQL baseline currently passes 8 tests with 50 assertions. See [the testing guide](tests/README.md) for coverage, limitations and individual test commands. MySQL foreign-key enforcement and the forthcoming PHP backend require separate coverage.
+SQL tests use a fresh in-memory SQLite database; PHP tests run without a database component. The suite currently passes 20 tests with 527 assertions. See [the testing guide](tests/README.md) for coverage, limitations and individual test commands. MySQL foreign-key enforcement requires separate verification.
 
 ## ☕️ Buy me a coffee
 
