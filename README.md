@@ -147,4 +147,6 @@ Over the years, I’ve had lovely messages from people using my work in projects
 
 * **2026-12-02** - 0.1-dev
 	- SQL read access through public models, primary-key aliases, relations, developer browser and tests.
+* **2026-12-02** - 0.2-dev
+	- PHP read access through public models, improvements to developer browser.
 
