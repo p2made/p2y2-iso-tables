@@ -29,6 +29,12 @@ Alternatively, add the package to the `require` section of `composer.json`:
         "p2made/p2y2-iso-tables": "dev-main"
 ```
 
+Then run:
+
+```sh
+composer update
+```
+
 The package includes schema and data-import migrations. To apply them to the application's configured database:
 
 ```sh
