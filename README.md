@@ -7,7 +7,7 @@ ISO code tables for Yii2 developers whose work has international scope.
 * 💱 ISO 4217 — currency codes
 * 🔗 Continents, regions, and country–language and currency–country associations
 
-See [the data dictionary 📓](data/README.md) for full details of the data.
+See [the data dictionary 📓](docs/data.md) for full details of the data.
 
 Use these reference records for consistent entered data, validation and menu lists. Public models provide read-only access. Application-specific settings, such as which languages a site supports, belong in the application's own tables and can reference the ISO codes. Because this is a reference data set, developers wanting to create a customised version of the data should do so in their own tables.
 
